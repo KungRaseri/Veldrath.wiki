@@ -75,8 +75,8 @@ A three-phase plan:
 
 Estimated 3–4 weeks once started.
 
-### Godot Integration (Single-Player Frontend)
-The engine APIs are designed for Godot consumption. A production Godot project is out of scope for this repository but wiring it up is the intended next step after the multiplayer loop is stable.
+### External Consumer Integration (e.g. Godot, Unity)
+Because the engine exposes everything via MediatR commands and queries, integrating it with Godot (via GDNative), Unity, or any other .NET-capable host requires no changes to the engine itself. A dedicated Godot or Unity project is out of scope for this repository, but the architecture fully supports it.
 
 ---
 

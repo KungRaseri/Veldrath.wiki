@@ -2,7 +2,7 @@
 
 RealmEngine is a **.NET 10 RPG backend engine** built around clean architecture principles — CQRS with MediatR, vertical slice feature organization, and a rich JSON-driven data pipeline.
 
-It's designed to be consumed by a UI layer (currently [Godot](https://godotengine.org/), with a native [Avalonia](https://avaloniaui.net/) multiplayer client in development) via a simple command/query API.
+It’s designed to be **UI-agnostic** — any .NET application consumes it via a simple `mediator.Send(command)` API. The official clients in this repository are both [Avalonia](https://avaloniaui.net/)-based: **RealmUnbound** (the multiplayer game) and **RealmForge** (the JSON data editor).
 
 ---
 
