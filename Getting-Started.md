@@ -129,6 +129,6 @@ RealmEngine/
 
 ## Next Steps
 
-- Read the [Game Design Document](https://github.com/KungRaseri/RealmEngine/blob/main/docs/GDD-Main.md) for a full system overview
+- Read the [Game Design Document](https://kungraseri.github.io/RealmEngine/GDD-Main/) for a full system overview
 - Browse the [full documentation](https://kungraseri.github.io/RealmEngine/) for architecture details, standards, and API specs
 - Check [[Contributing]] if you want to submit changes

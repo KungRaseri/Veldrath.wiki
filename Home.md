@@ -34,7 +34,7 @@ It’s designed to be **UI-agnostic** — any .NET application consumes it via a
 ## Quick Links
 
 - 📖 [Full Documentation](https://kungraseri.github.io/RealmEngine/) — MkDocs site with all systems, standards, and API specs
-- 🗺️ [Game Design Document](https://github.com/KungRaseri/RealmEngine/blob/main/docs/GDD-Main.md) — Complete game specification
-- 📋 [Implementation Status](https://github.com/KungRaseri/RealmEngine/blob/main/docs/IMPLEMENTATION_STATUS.md) — What's done (95%, 19/20 systems)
+- 🗺️ [Game Design Document](https://kungraseri.github.io/RealmEngine/GDD-Main/) — Complete game specification
+- 📋 [Implementation Status](https://kungraseri.github.io/RealmEngine/IMPLEMENTATION_STATUS/) — What's done (95%, 19/20 systems)
 - 🐛 [Issues](https://github.com/KungRaseri/RealmEngine/issues) — Bug reports and feature requests
 

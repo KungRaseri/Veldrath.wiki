@@ -49,7 +49,7 @@ It's a zero-configuration embedded NoSQL database — no server, no migrations, 
 
 ### Why JSON data files instead of a database for game content?
 
-Game data (items, enemies, abilities, spells) changes frequently during development and benefits from version control, diffs, and human readability. A JSON file checked into git is far easier to review and iterate on than rows in a database. The [JSON v5.1 standards](https://kungraseri.github.io/RealmEngine/standards/json/README.md) keep files consistent and the reference system (`@domain/path:item`) handles cross-file linking.
+Game data (items, enemies, abilities, spells) changes frequently during development and benefits from version control, diffs, and human readability. A JSON file checked into git is far easier to review and iterate on than rows in a database. The [JSON data standards](https://kungraseri.github.io/RealmEngine/standards/json/) keep files consistent and the reference system (`@domain/path:item`) handles cross-file linking.
 
 ---
 

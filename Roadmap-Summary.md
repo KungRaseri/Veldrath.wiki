@@ -1,6 +1,6 @@
 # Roadmap Summary
 
-A plain-English overview of what's built, what's in progress, and what's coming next. For full detail see the [Roadmap](https://github.com/KungRaseri/RealmEngine/blob/main/docs/ROADMAP.md) and [Implementation Status](https://github.com/KungRaseri/RealmEngine/blob/main/docs/IMPLEMENTATION_STATUS.md) docs.
+A plain-English overview of what's built, what's in progress, and what's coming next. For full detail see the [Roadmap](https://kungraseri.github.io/RealmEngine/ROADMAP/) and [Implementation Status](https://kungraseri.github.io/RealmEngine/IMPLEMENTATION_STATUS/) docs.
 
 ---
 
@@ -88,4 +88,4 @@ Because the engine exposes everything via MediatR commands and queries, integrat
 
 ---
 
-> For granular task-level detail, see the [full Roadmap doc](https://github.com/KungRaseri/RealmEngine/blob/main/docs/ROADMAP.md).
+> For granular task-level detail, see the [full Roadmap doc](https://kungraseri.github.io/RealmEngine/ROADMAP/).
