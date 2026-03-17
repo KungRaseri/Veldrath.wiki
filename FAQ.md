@@ -16,13 +16,13 @@ RealmEngine is **UI-agnostic** — it has zero UI framework dependencies and exp
 
 The official clients built in *this repository* both use [Avalonia](https://avaloniaui.net/):
 - **RealmUnbound.Client** — cross-platform desktop client for the multiplayer game
-- **RealmForge** — JSON game data editor
+- **RealmForge** — Postgres content editor
 
 External consumers like Godot (via GDNative), Unity (via C# scripting), or a custom console app are fully supported by the architecture — they just aren't actively developed here.
 
 ### Can I use this as a base for my own game?
 
-Yes. The architecture is deliberately generic — you'd swap out the JSON data files and tune the systems for your game. The engine is MIT licensed.
+Yes. The architecture is deliberately generic — you'd populate the content catalog with your own data and tune the systems for your game. The engine is MIT licensed.
 
 ---
 
@@ -43,13 +43,11 @@ Three reasons:
 
 Cross-platform. Avalonia runs on Windows, macOS, and Linux. WPF is Windows-only. Since the server runs on Linux (Docker), having a matching Linux-compatible client matters.
 
-### Why LiteDB for persistence?
+### Why PostgreSQL and EF Core for persistence?
 
-It's a zero-configuration embedded NoSQL database — no server, no migrations, single file. Perfect for save games and local caching. If the project ever needs a shared database (e.g., for multiplayer leaderboards), PostgreSQL is already wired up in the Server.
+Game content (weapons, armor, spells, abilities, etc.) lives in a PostgreSQL database via EF Core's `ContentDbContext`, with a full migration history. Save data (character saves, inventory records, hall-of-fame entries) is stored in a separate `GameDbContext`. Both use EF Core's InMemory provider for tests — no database required to run the test suite.
 
-### Why JSON data files instead of a database for game content?
-
-Game data (items, enemies, abilities, spells) changes frequently during development and benefits from version control, diffs, and human readability. A JSON file checked into git is far easier to review and iterate on than rows in a database. The [JSON data standards](https://kungraseri.github.io/RealmEngine/standards/json/) keep files consistent and the reference system (`@domain/path:item`) handles cross-file linking.
+This approach gives the engine typed entities, queryable indexes, and schema migrations, and lets **RealmForge** read from and write to the same content catalog the engine queries at runtime.
 
 ---
 

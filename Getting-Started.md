@@ -114,11 +114,11 @@ dotnet run --project RealmUnbound.Client
 ```
 RealmEngine/
 ├── RealmEngine.Core/       # Game logic — Features/, Generators/, Services/
-├── RealmEngine.Data/       # JSON data pipeline — Data/Json/ has all game data
+├── RealmEngine.Data/       # EF Core repositories — ContentDbContext + GameDbContext
 ├── RealmEngine.Shared/     # Shared models and abstractions
 ├── RealmUnbound.Server/    # ASP.NET Core game server
 ├── RealmUnbound.Client/    # Avalonia UI desktop client
-├── RealmForge/             # JSON data editor
+├── RealmForge/             # Avalonia DB content editor for game entities
 ├── [Project].Tests/        # One test project per library/app
 ├── docs/                   # Full documentation (also on GitHub Pages)
 ├── scripts/                # Build, package, and deploy scripts

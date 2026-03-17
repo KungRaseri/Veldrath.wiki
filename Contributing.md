@@ -44,7 +44,7 @@ git checkout -b feature/my-improvement
 - **Engine logic** goes in `RealmEngine.Core` organized by feature slice under `Features/`
 - **New MediatR commands/queries** follow the pattern: `Command/Query` record + `Handler` class in the same file, in the relevant `Features/` subfolder
 - **Models and interfaces** belong in `RealmEngine.Shared` if shared across projects, otherwise in the project that owns them
-- **JSON data files** must comply with the [JSON data standards](https://kungraseri.github.io/RealmEngine/standards/json/)
+- **Game content** lives in the PostgreSQL content catalog; use **RealmForge** to add or modify entities
 - **No production UI code** in the engine libraries — zero dependency on any UI framework in Core/Shared/Data
 
 ### Tests

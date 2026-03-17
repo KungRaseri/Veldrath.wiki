@@ -29,18 +29,18 @@ The engine is feature-rich and fully testable, with 8,500+ tests passing at 100%
 | Exploration and location generation | ✅ Complete |
 | Shop / economy with dynamic pricing | ✅ Complete |
 | Status effects (poison, stun, burning, etc.) | ✅ Complete |
-| Save / load with LiteDB | ✅ Complete |
+| Save / load (EF Core, save-scoped inventory) | ✅ Complete |
 | Harvesting system | ✅ Complete |
 | Progression and leveling | ✅ Complete |
 | NPC generation | ✅ Complete |
-| JSON data pipeline (211 files, v5.1 standards) | ✅ Complete |
+| Content catalog (PostgreSQL via EF Core, migrations) | ✅ Complete |
 | MediatR CQRS pipeline with validation & logging | ✅ Complete |
 | Exception handling and structured logging | ✅ Complete |
 | Death and respawn system | ✅ Complete |
 
-### RealmForge (JSON Data Editor)
-- Avalonia desktop app for editing all 211 JSON game data files
-- Reference system browser, live validation, catalog management
+### RealmForge (Database Content Editor)
+- Avalonia desktop app for managing game entities in the PostgreSQL content catalog
+- Entity editing, live validation, and catalog management
 - Fully functional, tests passing
 
 ### RealmUnbound (Multiplayer)
@@ -69,7 +69,7 @@ Key pieces remaining:
 **Design is complete, implementation not started.**
 
 A three-phase plan:
-1. **Content modules** — JSON-only mods that add new items, enemies, quests without touching code
+1. **Content modules** — Mods that add new items, enemies, and quests by extending the content catalog without touching code
 2. **Override support** — Mods can replace existing content with conflict detection
 3. **C# scripting** — Advanced mods with Roslyn-compiled scripts in a security sandbox
 
