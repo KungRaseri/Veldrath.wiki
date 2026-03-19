@@ -11,7 +11,7 @@
 
 ### ⚠️ Modding Support - NOT STARTED (Design Complete)
 
-**Feature Page**: [[Modding|Engine/features/Modding]]  
+**Feature Page**: [[Modding|Engine-Modding]]  
 **Project**: `RealmEngine.Modding` (new separate assembly)
 
 **Implementation Plan:**
@@ -53,6 +53,6 @@
 
 ## 📚 Documentation
 
-- [[Game Design Document|Engine/GDD]] — complete game specification
+- [[Game Design Document|Engine-GDD]] — complete game specification
 - [[Roadmap Summary]] — milestones and project direction
 - See sidebar → RealmEngine for individual feature pages

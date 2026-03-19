@@ -6,8 +6,8 @@ RealmUnbound is the official multiplayer RPG built on the RealmEngine library.
 
 | Component | Description |
 |-----------|-------------|
-| [[Server\|Unbound/Server]] | ASP.NET Core + SignalR game server |
-| [[Client\|Unbound/Client]] | Avalonia cross-platform desktop client |
+| [[Server\|Unbound-Server]] | ASP.NET Core + SignalR game server |
+| [[Client\|Unbound-Client]] | Avalonia cross-platform desktop client |
 | **RealmUnbound.Contracts** | Shared DTOs between client and server |
 | **RealmUnbound.Discord** | Discord bot integration |
 

@@ -28,15 +28,15 @@ It’s designed to be **UI-agnostic** — any .NET application consumes it via a
 | Contribute code or fix a bug | [[Contributing]] |
 | Understand why certain decisions were made | [[FAQ]] |
 | See what's built and what's planned | [[Roadmap Summary\|Roadmap-Summary]] |
-| See implementation status | [[Implementation Status\|Engine/Implementation-Status]] |
-| Read the game design document | [[Game Design\|Engine/GDD]] |
+| See implementation status | [[Implementation Status\|Engine-Implementation-Status]] |
+| Read the game design document | [[Game Design\|Engine-GDD]] |
 | Browse per-system feature docs | See sidebar → RealmEngine |
 
 ---
 
 ## Quick Links
 
-- �️ [[Game Design Document|Engine/GDD]] — complete game specification
-- 📋 [[Implementation Status|Engine/Implementation-Status]] — 19/20 systems, 2,595+ engine tests
+- 🗺️ [[Game Design Document|Engine-GDD]] — complete game specification
+- 📋 [[Implementation Status|Engine-Implementation-Status]] — 19/20 systems, 2,595+ engine tests
 - 🐛 [Issues](https://github.com/KungRaseri/RealmEngine/issues) — bug reports and feature requests
 
