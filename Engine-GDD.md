@@ -1,10 +1,10 @@
 # Game Design Document - RealmEngine
 
 **Project**: RealmEngine  
-**Version**: 1.7  
-**Last Updated**: January 6, 2026  
-**Engine**: .NET 9.0 Console Application  
-**Architecture**: Vertical Slice + CQRS Pattern  
+**Version**: 2.0  
+**Last Updated**: March 19, 2026  
+**Engine**: .NET 10 — framework-agnostic engine library  
+**Architecture**: CQRS / MediatR, vertical slice feature organization  
 
 ---
 
@@ -22,7 +22,7 @@
 
 ## Executive Summary
 
-**RealmEngine** is a feature-rich, turn-based role-playing game built as a .NET Core console application. It combines classic RPG mechanics (character creation, combat, inventory, quests) with modern software architecture patterns (CQRS, Vertical Slice, MediatR event-driven design).
+**RealmEngine** is a framework-agnostic .NET 10 RPG game logic library. It exposes all game operations as MediatR commands and queries — any .NET application (Avalonia, ASP.NET Core, console, etc.) can consume it via `mediator.Send(command)`. Classic RPG mechanics (character creation, combat, inventory, quests) are implemented as vertical slices with clean CQRS separation.
 
 ### Key Highlights
 
@@ -30,15 +30,14 @@
 - **6 Character Classes**: Warrior, Rogue, Mage, Cleric, Ranger, Paladin
 - **Turn-Based Combat**: Tactical combat with dodge, critical hits, blocking, and item usage
 - **Procedural Content**: Random enemies, loot, and NPCs using Bogus library
-- **Rich UI**: Interactive menus, character sheets, and combat displays
-- **Persistent State**: LiteDB for save/load functionality with auto-save
+- **Persistent State**: EF Core + PostgreSQL for content; EF Core for save/load with auto-save
 - **Quest System**: Main quest chain with 6 major quests and achievement tracking
-- **Difficulty Modes**: 5 difficulty levels including permadeath and Apocalypse mode
+- **Difficulty Modes**: 7 difficulty levels (Easy → Apocalypse) including Ironman, Permadeath, and Apocalypse
 - **New Game+**: Replay with bonus stats and retained achievements
 
 ### Development
 
-This game features a modern software architecture with vertical slice organization, CQRS pattern, and event-driven design using MediatR. A companion WPF tool (**RealmForge**) provides visual editing of game data files.
+The engine uses a modern software architecture with vertical slice organization, CQRS pattern, and MediatR dispatch. **RealmForge** is an Avalonia desktop app for managing content in PostgreSQL. **RealmUnbound** is the official multiplayer game (Avalonia client + ASP.NET Core / SignalR server) built on top of the engine.
 
 **For current implementation status, test counts, and feature completion percentages, see IMPLEMENTATION_STATUS.md.**
 
@@ -226,7 +225,7 @@ Item statistics scale based on rarity tier, item level, and applied traits. The 
 Traits are assigned based on item type, rarity, and available trait pools. Trait combinations create build-defining equipment without manual item design.
 
 **Data-Driven Architecture:**
-All item generation rules, trait definitions, and naming patterns live in external data files following established standards (v4.0 JSON specification). This allows content expansion without code changes.
+All item generation rules, trait definitions, and naming patterns are stored in PostgreSQL and loaded via EF Core repositories. This allows content expansion without code changes.
 
 ### 4. Progression System
 
@@ -412,11 +411,10 @@ Powerful special moves with long cooldowns - all Tier 5:
 **Class Integration:**
 Each class has signature abilities defining their playstyle. Classes start with 2-3 core abilities and unlock more through leveling, questing, or specialization choices.
 
-**Data Structure (v4.2):**
-Abilities use consolidated catalogs with unified traits system:
+**Data Structure:**
+Abilities are stored in PostgreSQL. `EfCoreAbilityRepository` loads them into `AbilityDataService` at startup via `CatalogInitializationService`.
 - Flat fields: slug, name, displayName, description, tier, selectionWeight
-- Traits contain: all gameplay properties (baseDamage, cooldown, range, etc.)
-- 4 catalog files: active, passive, reactive, ultimate
+- Stats contain: all gameplay properties (baseDamage, cooldown, range, etc.)
 
 **Distinct from Skills & Spells:**
 - **Skills** = Passive proficiency (always active, improves with use, no activation)
@@ -495,11 +493,10 @@ The magic skill system provides depth through specialization:
 
 **Example**: A character with Arcane 50, Force Magic 30, INT 18 deals maximum damage with force-based arcane spells.
 
-**Data Structure (v4.2):**
-Spells use single consolidated catalog organized by tradition:
+**Data Structure:**
+Spells are stored in PostgreSQL. `EfCoreSpellRepository` loads them into `SpellDataService` at startup via `CatalogInitializationService`.
 - Flat fields: slug, name, displayName, description, rank, selectionWeight
-- Traits contain: minimumSkillRank, manaCost, range, targetType, damageType, baseDamage, duration, etc.
-- All 144 spells in `spells/catalog.json`
+- Stats contain: minimumSkillRank, manaCost, range, targetType, damageType, baseDamage, duration, etc.
 
 **Distinct from Skills & Abilities:**
 - **Skills** = Passive proficiency (determines spell access and effectiveness)
@@ -1015,36 +1012,17 @@ Achievements persist across saves and New Game+ playthroughs.
 
 ### 9. Difficulty System
 
-Multiple difficulty modes cater to different player preferences and skill levels, adjusting challenge and rewards accordingly.
+7 difficulty modes cater to different player preferences. Each mode adjusts player/enemy damage multipliers, enemy health, death penalties, and special flags.
 
-**Difficulty Modes:**
-
-**Casual Mode:**
-- Reduced enemy strength for relaxed gameplay
-- Forgiving death penalties
-- Focus on story and exploration
-
-**Normal Mode:**
-- Balanced challenge for standard play
-- Moderate death penalties
-- Standard progression and rewards
-
-**Hard Mode:**
-- Increased enemy strength requiring tactical play
-- Harsher death penalties
-- Bonus rewards for skilled players
-
-**Nightmare Mode:**
-- Significantly tougher enemies
-- Permadeath (character deletion on death)
-- Substantially increased rewards
-
-**Apocalypse Mode:**
-- Maximum enemy strength
-- Permadeath with time pressure
-- Countdown timer creates urgency
-- Legendary rewards for successful completion
-- Quest completion grants time extensions
+| Mode | Description | Player DMG | Enemy DMG | Enemy HP | Special |
+|------|-------------|-----------|-----------|----------|---------|
+| **Easy** | Story Mode — reduced challenge | 1.5× | 0.75× | 0.75× | No item drops on death |
+| **Normal** | Balanced Experience (default) | 1.0× | 1.0× | 1.0× | 1 item dropped on death |
+| **Hard** | Experienced Players — tactical combat | 0.75× | 1.25× | 1.25× | Drop all inventory on death |
+| **Expert** | Brutal Challenge — veterans only | 0.5× | 1.5× | 1.5× | Drop all inventory on death |
+| **Ironman** | No Reloading — auto-save only | 0.75× | 1.25× | 1.25× | Auto-save only, drop all inventory |
+| **Permadeath** | One Life — save deleted on death | 0.5× | 1.5× | 1.5× | `IsPermadeath = true`, auto-save only |
+| **Apocalypse** | 4-Hour Speed Run — race against time | 1.0× | 1.0× | 1.0× | `IsApocalypse = true`, 240-minute timer |
 
 ### 10. Death System
 
@@ -1098,14 +1076,8 @@ Players can manually save at any time outside of combat, providing control over 
 **Multiple Save Slots:**
 Unlimited save slots support multiple characters and playthroughs without overwriting existing saves.
 
-**Save Data Scope:**
-Save files preserve complete game state:
-- Character attributes, level, and progression
-- Full inventory and equipped items
-- Quest progress and completion status
-- Achievement unlocks and statistics
-- Discovered locations and world state
-- Difficulty settings and mode flags
+**Persistence Layer:**
+Save data is stored via EF Core. `SaveGameService` manages the current save in-memory and persists it to the database. The save record includes difficulty level, character state, inventory, quest progress, and world flags.
 
 ### 12. New Game+ System
 
@@ -1131,26 +1103,7 @@ New Game+ mode allows players to replay the game with bonuses earned from comple
 - Encourages experimentation with different builds
 - Provides extended endgame content
 
-### 13. Magic & Spell System
-
-**Design Philosophy:**
-A comprehensive spell-casting system providing magical combat options and utility beyond physical abilities.
-
-**Spell Categories:**
-- **Offensive Spells**: Direct damage, area effects, damage-over-time
-- **Defensive Spells**: Shields, wards, damage mitigation
-- **Healing Spells**: Health restoration, regeneration, cure effects
-- **Utility Spells**: Teleportation, detection, illumination, utility
-- **Buff/Debuff Spells**: Temporary stat modifications for allies or enemies
-
-**Spell Mechanics:**
-- Mana costs balance spell power
-- Cooldowns prevent ability spam
-- Spell learning through scrolls, trainers, quest rewards
-- Spell schools categorize magic types
-- Spell combinations create synergistic effects
-
-### 14. Status Effects System
+### 13. Status Effects System
 
 **Design Philosophy:**
 Status effects add tactical depth through temporary conditions affecting combat and exploration.
@@ -1168,7 +1121,7 @@ Status effects add tactical depth through temporary conditions affecting combat 
 - Stacking rules for multiple effects
 - Visual indicators for active statuses
 
-### 15. Party System
+### 14. Party System
 
 **Design Philosophy:**
 Recruit and manage NPC allies for cooperative combat and enhanced strategic depth.
@@ -1186,7 +1139,7 @@ Recruit and manage NPC allies for cooperative combat and enhanced strategic dept
 - Ally abilities synergize with player skills
 - Resource management for entire party
 
-### 16. Reputation & Faction System
+### 15. Reputation & Faction System
 
 **Design Philosophy:**
 Player actions influence relationships with factions, unlocking or locking content based on choices.
@@ -1203,37 +1156,7 @@ Player actions influence relationships with factions, unlocking or locking conte
 - Guild factions providing specialized services
 - Antagonist factions creating conflict
 
-### 17. Audio System
-
-**Design Philosophy:**
-Immersive audio through background music and sound effects enhances atmosphere and player feedback.
-
-**Music System:**
-- **Location Music**: Unique themes per area type
-- **Combat Music**: Dynamic intensity based on battle state
-- **Boss Themes**: Memorable music for major encounters
-- **Ambient Soundscapes**: Environmental audio for immersion
-- **Victory Fanfares**: Celebration music for achievements
-
-**Sound Effects:**
-- **Combat Sounds**: Weapon impacts, ability effects, critical hits
-- **UI Sounds**: Menu navigation, confirmations, errors
-- **Environmental Sounds**: Ambient effects matching locations
-- **Action Feedback**: Audio cues for player actions
-
-### 18. Visual Enhancement System
-
-**Design Philosophy:**
-Visual polish through ASCII art, animations, and effects improves presentation without changing core gameplay.
-
-**Visual Features:**
-- **ASCII Art**: Location illustrations, title screens, boss portraits
-- **Combat Animations**: Attack effects, damage indicators, status visuals
-- **Transitions**: Screen transitions, fade effects, loading screens
-- **Particle Effects**: Visual flourishes for abilities and criticals
-- **UI Polish**: Refined menus, borders, decorative elements
-
-### 19. Online & Community Features
+### 16. Online & Community Features
 
 **Design Philosophy:**
 Community engagement through leaderboards, challenges, and shared content extends replayability.
@@ -1250,7 +1173,7 @@ Community engagement through leaderboards, challenges, and shared content extend
 - Offline play remains fully functional
 - Community-driven content discovery
 
-### 20. Quality of Life Enhancements
+### 17. Quality of Life Enhancements
 
 **Design Philosophy:**
 Convenience features reduce friction without compromising challenge or strategic depth.
@@ -1266,7 +1189,7 @@ Convenience features reduce friction without compromising challenge or strategic
 - **Auto-Sort**: Automatic inventory organization
 - **Batch Actions**: Perform multiple similar actions efficiently
 
-### 21. Modding Support
+### 18. Modding Support
 
 **Design Philosophy:**
 Enable community content creation through modding tools and APIs for extended longevity.
@@ -1282,13 +1205,7 @@ Enable community content creation through modding tools and APIs for extended lo
 **Mod Categories:**
 - Content mods (items, quests, NPCs)
 - Balance mods (difficulty, progression)
-- Visual mods (ASCII art, UI themes)
 - System mods (new mechanics, features)
-
-### 22. UI Technology Evolution
-
-**Design Philosophy:**
-Transition from console-based UI to graphical interface while preserving gameplay mechanics.
 
 **Godot Integration:**
 - **Graphical UI**: Rich visual interface replacing console
