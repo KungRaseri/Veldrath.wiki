@@ -16,6 +16,7 @@ It’s designed to be **UI-agnostic** — any .NET application consumes it via a
 | **RealmUnbound.Server** | ASP.NET Core game server with SignalR real-time hub |
 | **RealmUnbound.Client** | Avalonia cross-platform desktop client |
 | **RealmForge** | Avalonia DB content editor for managing game entities |
+| **RealmFoundry** | Blazor Server community content submission portal |
 
 ---
 
@@ -26,15 +27,16 @@ It’s designed to be **UI-agnostic** — any .NET application consumes it via a
 | Set up the project and run the tests | [[Getting Started]] |
 | Contribute code or fix a bug | [[Contributing]] |
 | Understand why certain decisions were made | [[FAQ]] |
-| See what's built and what's planned | [[Roadmap Summary]] |
-| Read detailed system documentation | [GitHub Pages docs](https://kungraseri.github.io/RealmEngine/) |
+| See what's built and what's planned | [[Roadmap Summary\|Roadmap-Summary]] |
+| See implementation status | [[Implementation Status\|Engine/Implementation-Status]] |
+| Read the game design document | [[Game Design\|Engine/GDD]] |
+| Browse per-system feature docs | See sidebar → RealmEngine |
 
 ---
 
 ## Quick Links
 
-- 📖 [Full Documentation](https://kungraseri.github.io/RealmEngine/) — MkDocs site with all systems, standards, and API specs
-- 🗺️ [Game Design Document](https://kungraseri.github.io/RealmEngine/GDD-Main/) — Complete game specification
-- 📋 [Implementation Status](https://kungraseri.github.io/RealmEngine/IMPLEMENTATION_STATUS/) — What's done (95%, 19/20 systems)
-- 🐛 [Issues](https://github.com/KungRaseri/RealmEngine/issues) — Bug reports and feature requests
+- �️ [[Game Design Document|Engine/GDD]] — complete game specification
+- 📋 [[Implementation Status|Engine/Implementation-Status]] — 19/20 systems, 2,595+ engine tests
+- 🐛 [Issues](https://github.com/KungRaseri/RealmEngine/issues) — bug reports and feature requests
 

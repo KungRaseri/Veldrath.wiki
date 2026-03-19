@@ -8,7 +8,7 @@ A plain-English overview of what's built, what's in progress, and what's coming 
 
 **19 of 20 backend game systems complete (95%)**
 
-The engine is feature-rich and fully testable, with 8,500+ tests passing at 100%. The remaining work is the modding system (design complete, implementation not started) and ongoing RealmUnbound multiplayer development.
+The engine is feature-rich and fully testable, with 2,595+ engine tests passing at 100%. The remaining work is the modding system (design complete, implementation not started) and ongoing RealmUnbound multiplayer development.
 
 ---
 
