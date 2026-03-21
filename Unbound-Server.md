@@ -24,8 +24,14 @@ All game operations flow through `GameHub` → MediatR → `RealmEngine.Core` ha
 | `GET /api/characters` | List characters for authenticated player |
 | `POST /api/characters` | Create a new character |
 | `DELETE /api/characters/{id}` | Delete a character |
-| `GET /api/zones` | List all zones (public) |
-| `GET /api/zones/{id}` | Get zone details (public) |
+| `GET /api/zones` | List all zones with online player counts (public) |
+| `GET /api/zones/{id}` | Get zone details with online player count (public) |
+| `GET /api/zones/by-region/{regionId}` | List zones in a specific region (public) |
+| `GET /api/regions` | List all regions ordered by level (public) |
+| `GET /api/regions/{id}` | Get region details (public) |
+| `GET /api/regions/{id}/connections` | Get adjacent regions (public) |
+| `GET /api/worlds` | List all worlds (public) |
+| `GET /api/worlds/{id}` | Get world details (public) |
 
 ## Hub Methods (`GameHub`)
 

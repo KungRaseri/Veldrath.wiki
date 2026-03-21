@@ -46,6 +46,7 @@
 - [[Overview|Unbound-Overview]]
 - [[Server|Unbound-Server]]
 - [[Client|Unbound-Client]]
+- [[World & Zones|Unbound-World]]
 
 ## 🔧 RealmForge
 - [[Overview|Forge-Overview]]
