@@ -15,7 +15,7 @@ Not yet — it's a fully functional game *engine backend*. Almost all game syste
 RealmEngine is **UI-agnostic** — it has zero UI framework dependencies and exposes everything via MediatR commands and queries. Any .NET application can call `mediator.Send(command)` to consume it.
 
 The official clients built in *this repository* both use [Avalonia](https://avaloniaui.net/):
-- **RealmUnbound.Client** — cross-platform desktop client for the multiplayer game
+- **Veldrath.Client** — cross-platform desktop client for the multiplayer game
 - **RealmForge** — Postgres content editor
 
 External consumers like Godot (via GDNative), Unity (via C# scripting), or a custom console app are fully supported by the architecture — they just aren't actively developed here.
@@ -76,9 +76,9 @@ It's a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) poin
 
 Yes. Because RealmEngine exposes everything through MediatR commands and queries, any .NET-capable consumer can integrate it. For Godot, you'd add the engine DLLs as a plugin and call `mediator.Send()` from C# scripts via GDNative. The same pattern works for Unity, a console app, or any other .NET host.
 
-A dedicated Godot or Unity project is not included in this repository — the focus here is the engine itself and the official Avalonia-based clients (RealmUnbound, RealmForge).
+A dedicated Godot or Unity project is not included in this repository — the focus here is the engine itself and the official Avalonia-based clients (Veldrath, RealmForge).
 
-### Is RealmUnbound (multiplayer) production-ready?
+### Is Veldrath (multiplayer) production-ready?
 
 Not yet — it's in active development. The server and client build and run, character creation works end-to-end, and the SignalR hub connects. Full gameplay loop support is in progress.
 

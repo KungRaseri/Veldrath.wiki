@@ -1,15 +1,15 @@
-# RealmUnbound — Multiplayer Game
+# Veldrath — Multiplayer Game
 
-RealmUnbound is the official multiplayer RPG built on the RealmEngine library.
+Veldrath is the official multiplayer RPG built on the RealmEngine library.
 
 ## Components
 
 | Component | Description |
 |-----------|-------------|
-| [[Server\|Unbound-Server]] | ASP.NET Core + SignalR game server |
-| [[Client\|Unbound-Client]] | Avalonia cross-platform desktop client |
-| **RealmUnbound.Contracts** | Shared DTOs between client and server |
-| **RealmUnbound.Discord** | Discord bot integration |
+| [[Server\|Veldrath-Server]] | ASP.NET Core + SignalR game server |
+| [[Client\|Veldrath-Client]] | Avalonia cross-platform desktop client |
+| **Veldrath.Contracts** | Shared DTOs between client and server |
+| **Veldrath.Discord** | Discord bot integration |
 
 ## Milestone Status
 

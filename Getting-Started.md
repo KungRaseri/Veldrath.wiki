@@ -35,7 +35,7 @@ Pick the solution that matches what you're working on:
 dotnet build RealmEngine.slnx
 
 # Client + Server (Avalonia required)
-dotnet build RealmUnbound.slnx
+dotnet build Veldrath.slnx
 
 # Tooling (RealmForge editor)
 dotnet build RealmForge.slnx
@@ -53,7 +53,7 @@ dotnet build Realm.Full.slnx
 dotnet test RealmEngine.slnx
 
 # Client tests (headless Avalonia, excludes interactive UI tests)
-dotnet test RealmUnbound.Client.Tests --filter "Category!=UI"
+dotnet test Veldrath.Client.Tests --filter "Category!=UI"
 
 # Full suite, excluding interactive UI tests
 dotnet test Realm.Full.slnx --filter "Category!=UI"
@@ -101,10 +101,10 @@ The server requires a PostgreSQL database. The easiest way is Docker:
 docker compose up postgres -d
 
 # Then build and run the server
-dotnet run --project RealmUnbound.Server
+dotnet run --project Veldrath.Server
 
 # In a second terminal, run the client
-dotnet run --project RealmUnbound.Client
+dotnet run --project Veldrath.Client
 ```
 
 ---
@@ -116,8 +116,8 @@ RealmEngine/
 ├── RealmEngine.Core/       # Game logic — Features/, Generators/, Services/
 ├── RealmEngine.Data/       # EF Core repositories — ContentDbContext + GameDbContext
 ├── RealmEngine.Shared/     # Shared models and abstractions
-├── RealmUnbound.Server/    # ASP.NET Core game server
-├── RealmUnbound.Client/    # Avalonia UI desktop client
+├── Veldrath.Server/    # ASP.NET Core game server
+├── Veldrath.Client/    # Avalonia UI desktop client
 ├── RealmForge/             # Avalonia DB content editor for game entities
 ├── [Project].Tests/        # One test project per library/app
 ├── docs/                   # Full documentation (also on GitHub Pages)

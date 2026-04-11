@@ -1,6 +1,6 @@
-# RealmUnbound — World & Zones
+# Veldrath — World & Zones
 
-RealmUnbound takes place in **Draveth**, a world defined by a strict hierarchy:
+Veldrath takes place in the world of **Veldrath**, defined by a strict hierarchy:
 
 ```
 World → Region → Zone
@@ -10,12 +10,12 @@ Every zone belongs to a region, and every region belongs to a world. This hierar
 
 ---
 
-## The World: Draveth
+## The World: Veldrath
 
 | Property | Value |
 |----------|-------|
-| **Id** | `draveth` |
-| **Name** | Draveth |
+| **Id** | `veldrath` |
+| **Name** | Veldrath |
 | **Description** | A world scarred by ancient war, slowly reclaimed by nature and the bold. |
 | **Era** | The Age of Embers |
 

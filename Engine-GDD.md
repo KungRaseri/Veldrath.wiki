@@ -37,7 +37,7 @@
 
 ### Development
 
-The engine uses a modern software architecture with vertical slice organization, CQRS pattern, and MediatR dispatch. **RealmForge** is an Avalonia desktop app for managing content in PostgreSQL. **RealmUnbound** is the official multiplayer game (Avalonia client + ASP.NET Core / SignalR server) built on top of the engine.
+The engine uses a modern software architecture with vertical slice organization, CQRS pattern, and MediatR dispatch. **RealmForge** is an Avalonia desktop app for managing content in PostgreSQL. **Veldrath** is the official multiplayer game (Avalonia client + ASP.NET Core / SignalR server) built on top of the engine.
 
 **For current implementation status, test counts, and feature completion percentages, see IMPLEMENTATION_STATUS.md.**
 

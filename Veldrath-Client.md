@@ -1,18 +1,18 @@
-# RealmUnbound Client
+# Veldrath Client
 
 **Technology**: Avalonia 11 (.NET 10) + ReactiveUI
 
 ## Running
 
 ```powershell
-dotnet run --project RealmUnbound.Client
+dotnet run --project Veldrath.Client
 ```
 
 ## Architecture
 
 - `ServerConnectionService` wraps `HubConnection` with bearer-token auth, auto-reconnect, and typed event subscriptions
 - ViewModels use `ReactiveCommand.CreateFromTask` for async hub calls and `WhenAnyValue` for derived state
-- `RealmUnbound.Contracts` DTOs are shared between client and server — no model duplication
+- `Veldrath.Contracts` DTOs are shared between client and server — no model duplication
 
 ## Screens
 

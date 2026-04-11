@@ -1,4 +1,4 @@
-# RealmUnbound Server
+# Veldrath Server
 
 **Technology**: ASP.NET Core (.NET 10) + SignalR + EF Core
 
@@ -8,7 +8,7 @@
 # Start Postgres first
 docker compose up postgres -d
 
-dotnet run --project RealmUnbound.Server
+dotnet run --project Veldrath.Server
 ```
 
 ## Architecture

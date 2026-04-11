@@ -8,7 +8,7 @@ A plain-English overview of what's built, what's in progress, and what's coming 
 
 **19 of 20 backend game systems complete (95%)**
 
-The engine is feature-rich and fully testable, with 2,595+ engine tests passing at 100%. The remaining work is the modding system (design complete, implementation not started) and ongoing RealmUnbound multiplayer development.
+The engine is feature-rich and fully testable, with 2,595+ engine tests passing at 100%. The remaining work is the modding system (design complete, implementation not started) and ongoing Veldrath multiplayer development.
 
 ---
 
@@ -43,7 +43,7 @@ The engine is feature-rich and fully testable, with 2,595+ engine tests passing 
 - Entity editing, live validation, and catalog management
 - Fully functional, tests passing
 
-### RealmUnbound (Multiplayer)
+### Veldrath (Multiplayer)
 - ASP.NET Core server with SignalR hub — running and accepting connections
 - Avalonia client — connects, authenticates (JWT), character creation works
 - Real-time events wired between server and client
@@ -52,7 +52,7 @@ The engine is feature-rich and fully testable, with 2,595+ engine tests passing 
 
 ## In Progress
 
-### RealmUnbound Gameplay Loop
+### Veldrath Gameplay Loop
 The client/server plumbing is done. Next up is wiring the engine's game systems into the server hub so players can actually fight, loot, and progress through sessions.
 
 Key pieces remaining:
