@@ -44,9 +44,19 @@
 
 ## 🎮 Veldrath
 - [[Overview|Veldrath-Overview]]
+- [[World Lore|World-Veldrath]]
 - [[Server|Veldrath-Server]]
 - [[Client|Veldrath-Client]]
 - [[World & Zones|Veldrath-World]]
+
+**Regions & Zones**
+- [[Varenmark|Region-Varenmark]]
+  - [[Crestfall|Varenmark-Zone-Crestfall]]
+  - [[Ashlen Wood|Varenmark-Zone-Ashlen-Wood]]
+  - [[The Droveway|Varenmark-Zone-The-Droveway]]
+  - [[Grevenmire|Varenmark-Zone-Grevenmire]]
+  - [[The Halrow|Varenmark-Zone-The-Halrow]]
+  - [[Drowning Pits|Varenmark-Zone-Drowning-Pits]]
 
 ## 🔧 RealmForge
 - [[Overview|Forge-Overview]]
