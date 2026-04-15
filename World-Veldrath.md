@@ -1,59 +1,121 @@
 # World: Veldrath
 
-> *A world of scattered kingdoms, ancient ruins, and contested wilds, shaped by centuries of war and forgotten magic.*
+> *A world unmade by its own ambition. The empire is gone. What it did to the world is not.*
 
 ---
 
 ## Overview
 
-Veldrath is a world in the aftermath of collapse. The great empires that once divided and ordered it are gone — some destroyed in war, some consumed by time, some simply forgotten. What remains are their ruins, their roads, and the populations that outlived them: people who built new lives in the spaces the old powers left behind, in land that has been growing back wild for longer than anyone alive can remember.
+Veldrath is a world in the aftermath of the **Collapse** — the end of the Calethic Empire and everything that made it possible. What the Caleth built lasted for generations. What undid it happened faster than any living tradition can properly account for. What it left behind is still here: ruins, changed land, magic that no longer obeys, and the people who have been trying to rebuild ordinary lives in the wreckage ever since.
 
-The current era is called the **Age of Embers** — not because the fires are still burning, but because they have not fully gone out. Old conflicts simmer in forgotten places. Old magic persists in ruins that should by rights be inert. Old grudges survive in bloodlines that do not know their own history. Veldrath is not a world at war. It is a world that has not yet decided whether the war is over.
-
----
-
-## The Age of Embers
-
-The Age of Embers follows the **Sundering** — a term used loosely across different cultures to describe the collapse of the last imperial age, though no two traditions agree on when it happened, what caused it, or whether it was a single event at all. What the historical record does agree on: within a span of roughly two generations, three major civilisations ceased to function as unified powers. Their territories fragmented. Trade routes collapsed. Cities were abandoned, partially destroyed, or simply... changed hands in ways that the records do not fully describe.
-
-The three civilisations whose ruins define the current world:
-
-**The Dravan**
-A highland people who built in stone and buried their dead in chamber mounds beneath the heather. Dravan culture was organised around a complex ancestor-veneration tradition — their burial practices were elaborate, their record-keeping tied to genealogy, and their settlements built to last. Greymoor is Dravan country: the burial mounds that dot the moorland are theirs, the grey-stoned waytown of Aldenmere sits on Dravan foundations, and whatever animates the Barrow Deeps is something the Dravan either put there deliberately or failed to stop. Dravan ruins also appear at the edges of Varenmark — the lowland settlement roads that still carry cart traffic were originally Dravan-engineered.
-
-**The Thysmara**
-A coastal empire that built outward from the sea. The Thysmara were traders, colonisers, and builders of ports; their empire expanded along coastlines rather than inland, and at its height it controlled more of Veldrath's accessible harbours than any other power before or since. Saltcliff is Thysmara coast: the cliff-face city of Tolvaren was a Thysmara port before it was anything else, and the Sunken Name — the flooded ruin beneath the waves — is the drowned heart of what was once their greatest city. The reason it is underwater is not agreed upon.
-
-**The Kaldrek**
-Less an empire than a forge-culture — a volcanic-country people whose identity was built around metallurgy, conquest, and fire. The Kaldrek did not build roads; they built fortresses and furnaces. Cinderplain is their territory, still marked by the scorched skull-fields of armies that fought and died there and the forge-city of Skarhold, which operates inside a dormant caldera because the Kaldrek saw a dormant volcano and thought: workshop. Whether Kaldrek's Maw — the vent complex at the centre of Cinderplain — is named after a person, a god, or the land itself is a question scholars argue and locals do not care about.
+Two era names are in simultaneous use. Scholars call this period the **Ashen Age** — a name rooted in what the Collapse looked like from the outside, the imagery of something great reduced to nothing that could be swept away. Common people, especially in the central and outer regions, call it the **Age of Reclaiming** — they are not commemorating the disaster; they are describing what comes after it. Both names are current. Both are right about something the other misses.
 
 ---
 
-## Varenmark and the Starting Land
+## The Collapse
 
-Varenmark does not fit cleanly into any of the three civilisation histories. It is old settled land — drove roads, market crossings, farmsteads at the edge of older things — that the Dravan used as a lowland corridor, that the Thysmara never bothered with, and that the Kaldrek never reached. Its history is quieter and stranger than the imperial histories: the things that predate the Dravan roads are still here, and they have not introduced themselves.
+No two cultures agree entirely on what happened. The disagreements are not minor: some traditions hold that the Caleth brought catastrophe on themselves through specific and knowable hubris; others that what happened was more like a natural force that found a point of entry; others that the Collapse was not a single moment at all but a long unravelling that the historical record has compressed into an event because people find events easier to mourn than processes.
 
-Crestfall, where new characters begin, is a crossroads market town. It is warm and functional and as safe as anywhere in Veldrath gets. The zones beyond it — the Ashlen Wood, the Droveway, Grevenmire, the Halrow, the Drowning Pits — escalate from familiar wilderness into something older and less explicable. By the end of Varenmark, players have been introduced to the world's core tension: the surface of Veldrath is liveable. What is underneath it, or inside it, or watching it from the edges, is not.
+What the surviving accounts do agree on: the Calethic Empire ended. Its infrastructure failed. Its territories fragmented. The magic it depended on stopped working the way it had. Cities were abandoned, partially destroyed, or simply ceased to be maintained. The population that survived dispersed into the land the empire had held and began, over generations, to build other things.
 
-For full Varenmark detail: [[Region-Varenmark]].
+The Calethic name for the Collapse: [TBD — language pass Q3].
+
+---
+
+## The Calethic Empire
+
+The Caleth were conquerors and priest-kings. They built an empire across a significant portion of the known world, unified not only by force but by a particular relationship to magic: the Caleth had stable, controllable access to magical power, and they used it as the structural foundation of everything they built — administration, military supremacy, the consolidation of subject peoples, the maintenance of their priestly hierarchies.
+
+That stability was not theirs by right. They had acquired it through a compact with a planar being of significant power — one they believed they were directing, and one that had allowed them to believe this because it was useful that they did. The compact gave the Caleth what they wanted: supremacy, knowledge, transcendence within reach. What it actually gave the being was access woven into everything the empire built. The Caleth's control over the arrangement was always an illusion. The being's autonomy over it was always real.
+
+When members of the empire began to understand what they had done — and when the fracture lines that understanding created made unified action impossible — factions moved independently to try to reseal the being. The effort failed. What followed was retaliation: the being permanently altered the conditions under which magic operates throughout the world, and the cascade that followed unmade the empire entirely. Their heartland, the seat of their power and the territory most saturated with what their compact had made possible, is now the place called the Wound.
+
+---
+
+## The Aethori
+
+The Aethori were the priestly inner circle of the Calethic Empire — the class responsible for maintaining the compact and managing the interface between the empire's political structures and the being they had bound themselves to. At the height of empire they were among the most powerful figures in the world. They are not gone.
+
+Three tiers of the Aethori remain present in the world today:
+
+The **inner circle** — still active, fully aware of what the Aethori are and what they serve. Their numbers are small; their purposes are their own.
+
+The **Bound** — people carrying compulsion baked into bloodlines across generations. They may not know why they do what they do. The directives that move them predate their own births. Some are aware something is wrong. Most are not.
+
+The **scattered and purposeless** — carrying old instructions with no surviving context. They follow patterns they cannot explain, in service of goals that no longer exist in any form they could recognise.
+
+Their full Calethic title: [TBD — language pass Q3].
+
+---
+
+## The Unbound Ruin
+
+Scholars who study the Collapse call it the **Unbound**. People who encounter its effects and do not use scholarly language call it the **Ruin**. The Caleth and the Aethori had other names for it that are not in general use and are not fully translatable. The Calethic name: [TBD — language pass Q3].
+
+The Unbound exists outside all constraint — that is not a metaphor about its power but a description of its nature. Its presence is what it means for anything it touches to be in contact with something that operates without the limits that condition ordinary existence. The compact did not create it. The Collapse did not destroy it. What the Collapse did was end the arrangement that had given the Caleth their stable access and force a retaliatory alteration to the world, after which the being retreated into reduced presence.
+
+It is still here. Diminished. Partially contained. Not gone.
+
+The Wound — the former Calethic heartland — is where it retreated. In regions adjacent to the Wound, magic does not merely behave unpredictably. It behaves against expectation and intent. The distinction matters.
+
+---
+
+## Magic
+
+Under the Calethic compact, magic was stable and controllable. The Caleth built their entire civilisation on this fact. What the compact actually meant was that the being had agreed, for its own reasons, to make magical operations within the empire's sphere predictable. It was not a property of magic itself.
+
+Since the Collapse, that arrangement no longer exists. Magic throughout the world is permanently unpredictable — it behaves differently in different places, differently at different times, differently depending on proximity to what the Caleth left behind. No culture has achieved anything resembling the stable magical control the empire once had. Most cultures have stopped trying in that particular direction and have found other relationships to what remains: more cautious, more local, more uncertain.
+
+In wound-adjacent areas, magic does not simply become more unpredictable. It becomes actively wrong — it does things that reverse its intended direction, or correct, or fail in ways that suggest something is opposing it. Whether this is a property of the land, a residue of the being's presence, or something the Caleth built into the region during the height of their power is not agreed upon.
+
+---
+
+## The World's Shape
+
+The known world is organised along a spine of five regions, moving from the inhabited outer edge toward the former Calethic heartland.
+
+**Varenmark** *(working name)* is the starting region — old settled land at the western edge, culturally distant from the Wound and from anything that looks like Calethic history. Players begin here.
+
+**Greymoor** *(working name)* is the highland region that functions as the junction between all lands beyond Varenmark. Travel to the coast, the volcanic country, or deeper inward all passes through it.
+
+**Saltcliff** *(working name)* is the coastal region to the north of Greymoor — storm-cut cliffs, deep harbours, drowned places beneath the water.
+
+**Cinderplain** *(working name)* is the volcanic region to the east — ash-fields, fire-adapted land, the wreckage of things built by people who thought proximity to fire was a reasonable foundation for civilisation.
+
+**The Wound** *(working name)* is the endgame region — the former Calethic heartland, the place the being retreated to, the seat of whatever is left of the compact's consequences. The world beyond it is not described. The world's edge in all other directions is also not described. This is deliberate.
+
+---
+
+## Varenmark
+
+Varenmark is the region where new players begin, and it is chosen for a reason that the players will not understand until late in the arc.
+
+To the people who live there, Varenmark is simply where they live: old farmsteads, drove roads worn down by centuries of use, market towns at crossings that have been crossings for as long as anyone has maps. It is not the capital of anything. It was never the centre of anything. The things at the edges of it — the Wood, the Mire, the old pits, the buried estate — are strange, but people who grow up with strange things nearby develop calibrated responses to them. Locals are not naive. They simply do not have the context to know what the strangeness means.
+
+What Varenmark actually is: Calethic experimental territory. Not the heartland. Not the seat of power. The fringe — the edge where the empire ran its tests and built the things that were too uncertain to build near anything important. The strange things in Varenmark are not unrelated to the Caleth. They are Calethic remnants that no one has correctly identified yet, including the players, for most of the arc.
+
+By the end of the Varenmark arc, players understand that they started at the edge of something much older and much larger than the settled market country suggested. That understanding is the payoff.
+
+Crestfall is the starting town — a crossroads market town where three old drove roads meet. It is warm and functional and as safe as anywhere in Veldrath gets. For full Varenmark detail: [[Region-Varenmark]].
 
 ---
 
 ## Regions at a Glance
 
-| Region | Biome | Level Range | Starter | Town | Character |
+| Region | Biome | Level Range | Starter | Settlement | Note |
 |---|---|---|---|---|---|
-| Varenmark | Countryside | 0 – 6 | ✅ | Crestfall | Lowland pastoral, encroaching wilds, Dravan road network |
-| Greymoor | Highland | 5 – 14 | — | Aldenmere | Fog-wreathed moors, Dravan burial culture, wandering spirits |
-| Saltcliff | Coastal | 10 – 20 | — | Tolvaren | Thysmara cliff-coast, drowned empire, storm-battered harbours |
-| Cinderplain | Volcanic | 18 – 30 | — | Skarhold | Kaldrek ash plains, forge-culture, fire-touched creatures |
-
-Each region connects through Greymoor — the highland hub through which all travel beyond Varenmark must pass.
+| Varenmark *(working name)* | Countryside | 0–6 | ✅ | Crestfall | Calethic experimental fringe; locals don't know |
+| Greymoor *(working name)* | Highland | 5–14 | — | TBD | Hub connecting all regions beyond Varenmark |
+| Saltcliff *(working name)* | Coastal | 10–20 | — | TBD | — |
+| Cinderplain *(working name)* | Volcanic | 18–30 | — | TBD | — |
+| The Wound *(working name)* | — | Endgame | — | — | Former Calethic heartland; where the being retreated |
 
 ---
 
 ## Tone and Setting
 
-Veldrath is dark without being nihilistic. The world has had terrible things happen to it and is still inhabited by people trying to live ordinary lives in the wreckage. The tone is grounded: danger is real, magic is real but not casual, history has weight, and the things that went wrong in the past are still consequential in the present.
+Veldrath is dark without being nihilistic. The world has had catastrophic things happen to it and is still inhabited by people trying to live ordinary lives in what remains. The tone is grounded: danger is real, magic is real but unreliable and not casual, history has weight, and the things that went wrong in the past are still consequential in the present.
 
-Enemies are not abstractions — they are things that live here: bog creatures in Grevenmire that evolved in or were changed by the mire, ancestral constructs in the Barrow Deeps that the Dravan made and no longer control, fire-adapted predators in Cinderplain that predate the Kaldrek entirely. The world does not feel hostile for the sake of it. It feels like a place where humans moved in, and the things that were already there never fully moved out.
+Enemies are not abstractions. They are things that live here: creatures in Grevenmire that were changed by the mire or grew in it, things in the Drowning Pits that predate any human occupancy of the region, the Bound who do not fully understand what they are doing or why. The world does not feel hostile for the sake of hostility. It feels like a place where the Collapse happened and its consequences are still present, and where the people living in it are doing what people do — building, trading, avoiding the worst of it, and occasionally walking directly into something they should not have.
+
+The core tension is not good versus evil. It is the question of what the world is now, after what was done to it, and whether anyone is going to do anything about it — and whether doing something about it is the same as understanding it.
