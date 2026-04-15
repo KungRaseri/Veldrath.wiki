@@ -1,10 +1,12 @@
 # Varenmark — Crestfall
 
-> *The first fire you sleep beside. The last town many adventurers know well.*
+> *A crossroads that has always been a crossroads. Nobody asks why.*
 
-Crestfall is the beating heart of Varenmark — a working market town built on a low ridge above the surrounding farmland. It is neither grand nor fortified, but it is alive: merchants argue over stall space in the Aurelian Market, travellers dry their boots at the Hearthbound Inn, and the Low Quarter hums with the kind of commerce that doesn't make it onto ledgers. For most characters, Crestfall is where everything starts.
+Crestfall is the beating heart of Varenmark — a working market town built on a low ridge where three old drove roads converge. It is neither grand nor fortified, but it is alive: merchants argue over stall space in the Aurelian Market, travellers dry their boots at the Hearthbound Inn, and the Low Quarter hums with the kind of commerce that doesn't make it onto ledgers.
 
-The town proper is compact, divided by a north road that feeds into The Droveway and two east–west streets that bracket the central square. Exits from town lead directly onto the region map, connecting to the wilder zones of Varenmark.
+The town is dense with people and activity in a way that none of the outlying zones are. New arrivals find everything they need here before venturing further: equipment, rest, rumour, and the particular kind of knowledge that circulates in market towns about the land beyond the roads. The Hearthbound Inn is the only proper rest point in Varenmark. The Aurelian Market stocks the equipment and consumables needed for the first ventures outward.
+
+Three roads in. The same three roads out. The crossroads has looked exactly like this longer than Crestfall has had a name.
 
 ---
 
@@ -28,10 +30,10 @@ The town proper is compact, divided by a north road that feeds into The Droveway
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Crestfall Square | `crestfall-square` | — | Central plaza at the crossroads of Crestfall's two main streets. Notice boards, townsfolk, and civic life. |
-| The Aurelian Market | `aurelian-market` | — | A covered trading hall east of the square. General goods, equipment, and the occasional rare find. |
-| The Hearthbound Inn | `hearthbound-inn` | — | The inn west of the square. Rest, rumour, and the cheapest ale in the region. |
-| The Low Quarter | `low-quarter` | — | The southern district, below the ridge. Less polished, more interesting. |
+| The Crestfall Square | `crestfall-square` | — | The central plaza at the convergence of Crestfall's three roads. Notice boards, townsfolk, civic life, and worn stone paving that has been smoothed by traffic for longer than the market has existed. |
+| The Aurelian Market | `aurelian-market` | — | A covered trading hall east of the square. General goods, tier-1 equipment, consumables, and the occasional thing that arrived without full provenance. |
+| The Hearthbound Inn | `hearthbound-inn` | — | The inn west of the square. Warmth, rest, and the cheapest ale in the region. The only proper rest point in Varenmark; recovery here follows standard rest costs. |
+| The Low Quarter | `low-quarter` | — | The southern district, below the ridge. Less polished, more interesting. The commerce that doesn't register on the square's notice boards finds its way here. |
 
 ---
 
@@ -53,8 +55,17 @@ The town proper is compact, divided by a north road that feeds into The Droveway
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- Crestfall is the reference point for the entire starter experience. NPC density and interactable placement should be higher here than anywhere else in Varenmark.
-- The Hearthbound Inn is the canonical rest point. Rest cost should match the default (`RestAtInnCommand` default: 10 gold).
-- The Aurelian Market should stock tier-1 general equipment and consumables from the start.
+### The Crossroads Node
+
+Crestfall did not grow organically from the convergence of three roads. The convergence was designed. This location was a Calethic waypoint node — a logistical and administrative anchor point in the infrastructure network that supported the experimental operations throughout Varenmark. The site was chosen for specific properties of the ground beneath it; the roads were laid to connect it with the other work sites.
+
+The town itself is entirely post-Calethic — the market, the inn, the Low Quarter all grew up in the way that settlements grow when a well-connected crossroads exists. None of the current inhabitants have any knowledge of what the crossroads was before it was a crossroads.
+
+Beneath the Crestfall Square, at depth, is a Calethic marker stone — an administrative inscription marking the location's designation and its position in the Varenmark network. It is inert. It has not served any active function since the Collapse. It is the least dramatic remnant in Varenmark: the thing that connects everything was always a piece of administrative infrastructure, built to last without requiring maintenance.
+
+Players who fully reconstruct the Varenmark arc understand that they began at a node in a system — not randomly, not at a natural starting point, but at a specifically designated access location.
+
+</details>

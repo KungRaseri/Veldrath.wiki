@@ -2,9 +2,11 @@
 
 > *A road wide enough for cattle and commerce, and everything that follows both.*
 
-The Droveway is the old livestock road that runs north out of Crestfall toward the Greymoor border. It is the widest track in Varenmark — built for drovers moving herds between markets — and in its prime it was one of the busiest corridors in the region. That prime has passed. The trade has thinned, the waypost markers have weathered, and the fields that once flanked the road have sunk into soft ground where they shouldn't.
+The Droveway is the old livestock road that runs north out of Crestfall toward the Greymoor border. It is the widest track in Varenmark — built for drovers moving herds between markets — and in its prime it was one of the busiest corridors in the region. That prime has passed. The trade has thinned, the waypost markers have weathered, and the fields that once flanked the road have been sinking into soft ground for longer than anyone finds noteworthy.
 
-The zone is wide and horizontal in character: long sightlines, open terrain, and a road that invites movement more than exploration. What draws players off the road is the weathered waypost at the northern end — and the flooded fields hidden to the west that nobody mentions.
+The zone is wide and open in character — long sightlines, exposed terrain, enemies visible at range in a way the Wood never allows. This teaches a different kind of caution than the forest: not concealment, but positioning. The road invites movement; what lies off it is slower ground and less predictable.
+
+The Weathered Waypost at the northern end names towns that travellers who have been to those distances say the roads point toward well enough. The destinations at the end of them are another matter. The carving style is unlike anything in current use in Varenmark.
 
 ---
 
@@ -27,9 +29,9 @@ The zone is wide and horizontal in character: long sightlines, open terrain, and
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Drove Road | `drove-road` | — | The main road itself, running the length of the zone. Wide, worn, and exposed. |
-| The Weathered Waypost | `weathered-waypost` | — | An old carved stone marker at the northern end of the road. Names other towns that no longer exist. Serves as a fast-travel anchor once discovered. |
-| The Sunken Fields | `sunken-fields` | ✅ | Fields west of the road that have gradually dropped below grade. The reason is unclear. Best avoided after rain — or perhaps at all. |
+| The Drove Road | `drove-road` | — | The main road itself, running the full length of the zone. Wide, worn, exposed. Built for cattle and the commerce that follows them, wide enough that nothing on either side can approach without being seen first. |
+| The Weathered Waypost | `weathered-waypost` | — | An old carved stone marker at the northern end of the road. Names seven settlements on its faces. Several of those names correspond to nowhere currently inhabited. The carving style does not match anything in current use in Varenmark. Serves as a fast-travel anchor once discovered. |
+| The Sunken Fields | `sunken-fields` | ✅ | Fields west of the road that have been dropping below grade consistently, over decades, at a rate that has if anything been increasing. The ground here is soft in places where it has no geological reason to be. The cause is not recorded anywhere. |
 
 ---
 
@@ -52,8 +54,17 @@ The zone is wide and horizontal in character: long sightlines, open terrain, and
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- The Droveway is the zone that teaches players about sightlines and open-world exposure — enemies can be seen (and avoided) at range here, unlike the wood.
-- The long map shape makes it the most travel-heavy zone in Varenmark. Encounter pacing should reflect that; moderate density on the road, sparse off it.
-- The Sunken Fields should have a distinct visual identity (waterlogged, different tile mix) to signal it as something unusual even before players enter it.
+### The Transit Corridor
+
+The Droveway predates its use as a livestock road. The Caleth built this corridor as the primary transit route between their work sites in Varenmark — personnel, materials, and equipment moving between the Crestfall node, the Ashlen Wood binding site, the Grevenmire operational facility, and the Pits excavation. The road was wide because it needed to carry significant traffic. It was built to last because the project was expected to last.
+
+Beneath the road and the fields flanking it runs the underground connection network — a system of reinforced excavation tunnels linking the subsurface elements of the Varenmark project. These tunnels connected the Halrow's cellar operations to the Drowning Pits' excavation shafts and ran beneath the transit corridor for access efficiency.
+
+The tunnels are collapsing. They have been collapsing since the Collapse ended the maintenance that kept them stable, and the rate has been slow enough that the surface expression — the Sunken Fields — has been gradual rather than catastrophic. The fields west of the road are sinking because the ground beneath them is hollow, and the hollow is caving in. The road itself has held better because the Caleth built the road surface over reinforced substrate. It will not hold indefinitely.
+
+The Waypost's carved names include Calethic administrative site designations corresponding to locations in the Varenmark project network, not human settlements. Players who have gathered enough context from the Halrow's records can cross-reference these names and identify what the network connected.
+
+</details>

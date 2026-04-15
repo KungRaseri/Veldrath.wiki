@@ -2,9 +2,11 @@
 
 > *The mire does not attack. It simply waits, and accommodates whatever finds its way in.*
 
-Grevenmire is the eastern wetland of Varenmark — a broad, sprawling bog that sits between Crestfall and the Greymoor highlands. The ground is soft, the paths shift seasonally, and the fog that settles over the crossing each morning rarely fully lifts. Locals treat it as a necessary inconvenience on the road east; travellers who linger tend to find more than they bargained for.
+Grevenmire is the eastern wetland of Varenmark — a broad bog where the paths shift with the seasons, the fog settles in each morning and rarely fully lifts, and the ground off the crossing road is soft in the way that serious bogs are soft: not obviously unsafe until reassessment is no longer available. Locals treat it as a necessary hazard on the road east. Travellers who linger tend to find more than they arrived looking for.
 
-The zone is defined by a single crossing road that cuts east–west through the mire's middle, and a ruined estate that sits above the waterline to the north — the last remnant of a family that built too close to ground that could not hold their ambitions. Somewhere in the southern bog, rumoured but not charted, is a hollow full of old bones.
+Off-road movement carries a real cost here: slower, more demanding, with encounters that are harder to predict and exits that are harder to find. The crossing road is the only reliable route through, and it earns that name barely. Grevenmire represents the first significant difficulty step up from the early zones — more deliberate combat, real navigational pressure, no shortcuts.
+
+Northeast of the crossing, an estate rises above the waterline — partially collapsed, one wing still standing, the ground around it sunk lower than the structure it supports. The family that built it does not appear in any genealogical record that survives in Crestfall. Whatever they were doing here, they left before anyone thought to ask.
 
 ---
 
@@ -27,9 +29,9 @@ The zone is defined by a single crossing road that cuts east–west through the 
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Mire Crossing | `mire-crossing` | — | The raised causeway road that runs east–west through the centre of the bog. The only reliable route through Grevenmire. Barely. |
-| The Sunken Estate | `sunken-estate` | — | A partially collapsed manor northeast of the crossing. One wing still stands. Its occupants do not greet visitors warmly. |
-| The Bone Hollow | `bone-hollow` | ✅ | A depression in the southern mire, hidden below the waterline from any approach. What collected there, and why, is unclear. |
+| The Mire Crossing | `mire-crossing` | — | The raised causeway road that cuts east–west through the bog's centre. The only way through Grevenmire that doesn't require finding your own path through open wetland. The gravel surface holds, mostly, and the edges are not places worth testing. |
+| The Sunken Estate | `sunken-estate` | — | A partially collapsed manor northeast of the crossing, one wing still standing above the waterline. No family name in any Crestfall record is associated with the structure. No account of who built it, occupied it, or when it was left. Whatever is in the remaining wing now does not greet visitors warmly. |
+| The Bone Hollow | `bone-hollow` | ✅ | A depression in the southern mire, below the waterline from any approach. Not visible from the crossing or the estate track. Found only by travellers who go south into open bog and look at the right moment. What accumulated there is bone, and it has been accumulating for a long time. |
 
 ---
 
@@ -51,9 +53,17 @@ The zone is defined by a single crossing road that cuts east–west through the 
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- Grevenmire represents the first significant difficulty step up from the L1–2 zones. Combat here should feel more deliberate.
-- Off-road movement through the mire should carry a navigational cost (slower, more enemies, harder to predict exits).
-- The Sunken Estate should be the most visually distinct landmark in the zone — visible from the road but clearly dangerous.
-- Grevenmire's single level tier (3–3) makes it a short-stay zone; it should feel thorough rather than sprawling despite the large map.
+### The Managed Wetland
+
+Grevenmire is not a natural bog. The wetland conditions here were deliberately created by the Caleth — a controlled hydrological alteration of the Varenmark lowlands designed to produce specific substrate properties needed for the excavation work at the Pits. The mire's chemistry, its particular depth of soft ground, and its resistance to drainage are all products of Calethic hydrological engineering. The altered conditions have persisted for centuries because the changes were made to the land itself rather than to any structure that required maintenance.
+
+The Sunken Estate was the operational facility for the mire management project. It was not built as a residence; the residential appearance was functional cover for a Calethic research and operations facility. The family name that appears in no Varenmark record does not appear because there was no family — the personnel who occupied it were Calethic operatives who left when the project ended. The structure has been settling into unstable ground ever since.
+
+The Bone Hollow contains the physical remains of what the mire trials required. The specific nature of those trials — what was being tested, what subjects were used, what the Caleth were attempting to determine about the substrate before proceeding to excavation — is not legible from the bones alone. What is legible is the quantity: the Bone Hollow represents a sustained programme of work over an extended period, not a single incident.
+
+Players who have reconstructed enough of the Varenmark arc can identify the Sunken Estate's Calethic construction style and cross-reference what they find there with the management approach visible in the Halrow's cellar operation.
+
+</details>

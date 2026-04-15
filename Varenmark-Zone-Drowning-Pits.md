@@ -2,9 +2,11 @@
 
 > *They were dug for a reason. Nobody who goes deep enough to find it comes back to explain it.*
 
-The Drowning Pits are a series of excavation shafts southeast of Crestfall, sunk into the soft ground of the Varenmark lowlands. Their original purpose — mining, burial, ritual — is not recorded in any document that survives. What is known is that somewhere in the process of digging, they hit water, and the lower workings flooded. Work stopped. Whatever was already down there stayed down there. That was a long time ago.
+The Drowning Pits are a series of excavation shafts southeast of Crestfall, sunk into the soft ground of the Varenmark lowlands. Their original purpose — mining, burial, ritual — is not recorded in any document that survives at the surface. What is known is that somewhere in the digging, they hit water, and the lower workings flooded. Work stopped. The shafts sat open long enough to be found and used by people who assumed them abandoned. Whatever was already down there stayed down there.
 
-The Pits are the only true dungeon in Varenmark — tight, vertical, and unambiguous about the fact that you are going somewhere you were not meant to go. The deepest chamber has not been mapped.
+The Pits are the most linear zone in Varenmark — a clear top, a clear middle, and a deep end that the structure of the shafts points toward without ambiguity. The dungeon logic here is straightforward: you are going somewhere. Down. The Flooded Workings introduce terrain that the surface zones don't prepare for: water movement, different enemy presence, the acoustic properties of partially submerged chambers. Past them, the Deepest Chamber is the furthest navigable point. It has not been formally mapped.
+
+Co-levelled with the Halrow (4–6) to give players a choice at the arc's end: ruins above ground versus shafts below. Both paths lead to equivalent readiness for Greymoor.
 
 ---
 
@@ -27,9 +29,9 @@ The Pits are the only true dungeon in Varenmark — tight, vertical, and unambig
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Pit Descent | `pit-descent` | — | The first shaft and the main route downward. The walls are worked stone, dry at the top, increasingly damp below. |
-| The Flooded Workings | `flooded-workings` | — | The mid-level chamber where digging met groundwater. Partially navigable; parts are submerged. The flooding tunnel branches west from here. |
-| The Deepest Chamber | `deepest-chamber` | ✅ | The lowest accessible point of the Pits. Reached only by continuing past the Flooded Workings. Whatever was being dug toward is here. |
+| The Pit Descent | `pit-descent` | — | The first shaft and the main route downward. The walls are worked stone — dressed, cut with intention, not rough-quarried. Someone who knew what they were doing excavated this. Dry at the top; increasingly cold and damp as the descent continues. |
+| The Flooded Workings | `flooded-workings` | — | The mid-level chamber where the digging met groundwater. Partially navigable. The water level here is stable in a way that does not follow the seasonal variation of the mire above. The things that live in the water are not the same as the things that occupy the upper shafts. |
+| The Deepest Chamber | `deepest-chamber` | ✅ | The lowest accessible point, reached by continuing past the Flooded Workings along the main shaft. The terminus of active excavation — the point at which the digging stopped, whether by choice or by what the digging encountered. The ground here feels different in a way that is difficult to describe precisely. |
 
 ---
 
@@ -51,9 +53,23 @@ The Pits are the only true dungeon in Varenmark — tight, vertical, and unambig
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- The Drowning Pits are the most linear zone in Varenmark by design. Unlike the wood or mire, there is a clear top, middle, and bottom — the dungeon teaches dungeon logic.
-- The Flooded Workings should introduce a traversal challenge (water tiles, different movement rules or enemy types) that the surface zones do not have.
-- The Deepest Chamber is the hardest content in all of Varenmark. Reward should match; this is the region's final challenge before Greymoor.
-- Co-levelled with The Halrow (4–6) to give players a choice: ruins (Halrow) vs. depths (Pits). Both paths should lead to equivalent readiness for Greymoor.
+### The Deep Access Point
+
+The Drowning Pits were not an accident of mining or burial practice. The Caleth excavated these shafts with a specific target: a location in the deep substrate of Varenmark where the being's influence had already expressed itself into the physical geology — not a surface residue like the Ashlen Wood fragment, but something deeper, older, structural. A place where the boundary between ordinary material and the being's presence had already thinned without any Calethic intervention.
+
+The mire work in Grevenmire was preparatory — altering the substrate chemistry to make excavation through the lower ground layers viable. The Halrow was the management facility for the operation. The transit tunnels beneath the Droveway connected the logistical chain. Everything in Varenmark was oriented toward reaching this point.
+
+They reached it. Or close enough that the distinction stopped mattering.
+
+The reason the shafts flooded is not geological. The deep access point draws groundwater — as it draws the roots in the Halrow's cellars, and the water in the mire, and the excavated material that kept shifting in ways the Caleth's structural models didn't predict. The water level in the Flooded Workings does not follow seasonal variation because it is not controlled by seasonal conditions; it is controlled by what is below it.
+
+The project stopped because what came back up through the excavation could not be managed. The Caleth sealed what they could in the Halrow Vault and left without formally closing the shafts. The Deepest Chamber is where the digging ended — at an access point that remains open, and where the being's presence in the substrate has not diminished. Players who reach it and have assembled the Varenmark arc understand what they are standing above.
+
+The Pits were never abandoned in any meaningful sense. The Caleth simply stopped working here. The work was not completed and was not undone.
+
+See also: [[Varenmark-Zone-The-Halrow]] — the management facility that directed this excavation.
+
+</details>

@@ -2,9 +2,11 @@
 
 > *Old wood. Older silence. The trees here were here before the roads, and they will be here after.*
 
-The Ashlen Wood is the western forest of Varenmark — close enough to Crestfall to feel familiar, deep enough to feel forgotten. A single road threads through it, well-worn enough to be safe by daylight, but the trees crowd in on either side and the clearings between trunks hide things that move at night. It is the first wilderness zone most characters enter, and the first place the game stops holding their hand.
+The Ashlen Wood is the western forest of Varenmark — close enough to Crestfall to feel familiar, deep enough to feel forgotten. A single road threads through it, well-worn enough to be safe by daylight, but the trees crowd in on either side and what moves between them at night is not the same as what moves there by day.
 
-The wood is defined by its road, the old clearing halfway in, and a third location that does not appear on any signpost — a vast strangled oak said to mark the grave of something that did not die cleanly.
+The wood has two qualities that locals accept without comment. The light under the canopy is wrong — not dramatically, not in any way that suggests immediate danger, but in a way that is difficult to describe precisely and that nobody has ever adequately explained. And the clearings don't grow back. The Old Clearing has been open ground for longer than any memory extends. Seedlings don't take there. Nobody plants them, either.
+
+Off the main road to the east, past a spur that most travellers miss, is the Strangled Oak: a colossal dead tree wrapped in root and ivy until the original wood is invisible beneath it. Not on any map. Locals know it exists and do not go there.
 
 ---
 
@@ -27,9 +29,9 @@ The wood is defined by its road, the old clearing halfway in, and a third locati
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Wood Road | `wood-road` | — | The main north–south track through the wood. Patrolled by the occasional merchant caravan — and the things that prey on them. |
-| The Old Clearing | `old-clearing` | — | A wide break in the canopy. Firepit remnants and scattered bedrolls suggest it is used as a waypoint, though not always by friendly parties. |
-| The Strangled Oak | `strangled-oak` | ✅ | A colossal dead oak wrapped in ivy so thick the bark is invisible. Found off the eastern path by those who look. Not on any map. |
+| The Wood Road | `wood-road` | — | The main north–south track through the wood. Wide enough for a cart by daylight; narrower than it should feel at night. Used, which means maintained, which means someone decided the through-route was worth the cost. |
+| The Old Clearing | `old-clearing` | — | A wide break in the canopy that has been a clearing for longer than the road has been a road. Firepit remnants and scattered bedrolls mark it as a waypoint. Nothing grows back in the open ground here, which has been true for as long as anyone has checked. |
+| The Strangled Oak | `strangled-oak` | ✅ | A colossal dead tree at the end of an unmarked spur east of the road, wrapped so thickly in growth that the original wood is invisible. Not on any map. Found only by those who leave the road and look. The air around it carries a weight that has nothing to do with the wood's age. |
 
 ---
 
@@ -49,8 +51,17 @@ The wood is defined by its road, the old clearing halfway in, and a third locati
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- This zone introduces wilderness traversal: enemies on the road, foraging off it, and a hidden reward for players who explore beyond the obvious path.
-- The Strangled Oak is the first hidden sub-location most players find; its discovery reward should feel meaningful without being essential to progression.
-- No rest point — players should feel the pressure of returning to Crestfall or managing resources here.
+### The Binding Site
+
+The Ashlen Wood was the Caleth's earliest work in Varenmark — their first attempt to interact directly with the being's influence once they had identified that it had already expressed itself into the physical land here. The approach was binding: anchor a fragment of the influence to a fixed, stable physical location. Contain it. Study it from fixed proximity.
+
+The Strangled Oak is the binding point. The Caleth selected the oldest living thing in the wood, constructed an anchoring array around it, and used it as the physical medium for a fragment of the being's presence they had isolated from the surrounding substrate. The tree died as a result — not immediately, but gradually over what would have been years of sustained anchoring pressure. The growth wrapped around it afterward is not natural decay; it is the residual effect of the anchoring working in ways the Caleth did not fully predict.
+
+The binding partially worked. The fragment is still there. It has not dissipated in the centuries since the Caleth stopped maintaining the anchoring array; it has instead settled into a low-level equilibrium. The wrong light in the canopy is this equilibrium expressing itself outward from the binding point. The clearings that don't regrow are areas where the anchoring array originally extended beyond the Oak, and where the substrate is still inhospitable to ordinary growth.
+
+This was the Caleth's least certain work in Varenmark. The binding held, but the methodology was not scalable. The later work at the Pits used entirely different approaches.
+
+</details>

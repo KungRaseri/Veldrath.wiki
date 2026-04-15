@@ -2,9 +2,11 @@
 
 > *Whatever the Halrow was built for, it no longer serves that purpose. The stone remains. The purpose does not.*
 
-The Halrow is an old estate complex northeast of Grevenmire — or what remains of one. The main approach still holds, and the threshold arch that once marked the entrance to formal grounds still stands, but everything past it has been slowly consumed: by root, by rot, by whatever decided to move in after the family that owned it moved out. The cellars run deeper than the original builders left in the plans, and the vault at the far end of them has been collapsed long enough that no one alive remembers sealing it.
+The Halrow is a ruined estate complex at the end of the Droveway — or what remains of one. The main approach still holds. The threshold arch still stands. Everything past it has been consumed: by root, by rot, by the weight of time on a structure that lost its reason to be maintained. The cellars run deeper than the estate's visible footprint would suggest, and they run in directions that the original plans — if any survive — do not account for.
 
-The Halrow is the penultimate challenge of Varenmark — harder than the mire, structured like a dungeon in places, but still technically open sky overhead for most of it.
+The Halrow is architecturally distinct from the organic strangeness of the wood and the mire. It is structured, geometric, decayed in the way built things decay rather than the way living things do. The transition from open estate grounds downward into the cellar passages is the first mixed-environment zone in Varenmark — the shift from daylight into built underground space is deliberate and should be reinforced by overhead tile layers.
+
+At the far end of the cellar passage, behind a partial collapse large enough that the original closure appears intentional, is the Collapsed Vault. The collapse is old. Whatever was sealed here was sealed before anyone currently living in Varenmark's memory extends.
 
 ---
 
@@ -27,9 +29,9 @@ The Halrow is the penultimate challenge of Varenmark — harder than the mire, s
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
-| The Halrow Threshold | `halrow-threshold` | — | The original estate gatehouse and entrance arch, still standing. The main approach road terminates here. |
-| The Rootbound Cellars | `rootbound-cellars` | — | Underground storage chambers beneath the old west wing, now extensively infiltrated by root systems from above. Navigable, but tight. |
-| The Collapsed Vault | `collapsed-vault` | ✅ | A sealed vault at the end of the cellar passage that partially gave way. Accessible only from inside the cellars. What was stored there — or what got in — is unknown. |
+| The Halrow Threshold | `halrow-threshold` | — | The original gatehouse and entrance arch, still standing where the approach road terminates. The stone is older than it looks — the weathering pattern is inconsistent with the surrounding ruins in ways that suggest the arch predates the estate built around it. |
+| The Rootbound Cellars | `rootbound-cellars` | — | Underground storage chambers beneath the old west wing, extensively infiltrated by root systems from above. The passage goes further than storage cellars should. The root infiltration is heaviest near the sealed end — not lighter, as it would be if the roots were simply following moisture. |
+| The Collapsed Vault | `collapsed-vault` | ✅ | A vault at the end of the cellar passage that partially gave way — or was partially collapsed from the inside. Accessible only from the cellars. What is inside is not entirely inert. The Halrow is the most legible site in Varenmark; material records of the region's history survive here. |
 
 ---
 
@@ -51,9 +53,19 @@ The Halrow is the penultimate challenge of Varenmark — harder than the mire, s
 
 ---
 
-## Design Notes
+<details>
+<summary>Deep Lore — Spoilers</summary>
 
-- The Halrow should feel architecturally distinct from the organic wilderness of the wood and mire — structured, decayed, geometric ruins.
-- The transition from outdoor estate grounds to underground cellars is the first mixed-environment zone in Varenmark; overhead layer tiles should reinforce the shift indoors.
-- The Collapsed Vault is the hardest content in this zone. It should be optional but rewarding — a clear step above the rest of the Halrow.
-- Co-levelled with the Drowning Pits (4–6) to give players a choice at the tier-two difficulty step: ruins above ground vs. shafts below.
+### The Management Facility
+
+The Halrow is the most legible Calethic site in Varenmark. It was also designed to be legible — at least to Calethic personnel.
+
+The estate above ground was always cover. The Caleth built the surface structure to give the location a function that would not attract scrutiny: a large holding, visibly occupied, plausibly explained by regional administrative needs. The real facility was underground. The cellar passage network extends significantly further than the estate footprint and connects, at depth, to the transit tunnel system running beneath the Droveway — providing direct underground access between the Halrow operation and the Pits excavation.
+
+The Halrow was the management facility for the Pits project: logistics, records, personnel staging, and the technical apparatus for monitoring the excavation's progress toward the deep access point. What survives in the Collapsed Vault includes structural records of the Varenmark project — not complete, not fully legible without the Calethic language, but enough. Players who reach the Vault find material evidence that connects the Ashlen Wood binding work, the Grevenmire hydrological operation, the Droveway transit network, and the Pits excavation into a single coherent project.
+
+The Vault was sealed because of what came back up from the Pits in the final phase of the project. A fragment of the deep access point's influence had propagated up through the excavation shafts and could not be directed, contained, or dissipated by available methods. The Caleth sealed it here and left. The roots growing heaviest near the sealed end are drawn to it. It is not inert.
+
+See also: [[Varenmark-Zone-Drowning-Pits]] — the excavation site this facility managed.
+
+</details>
