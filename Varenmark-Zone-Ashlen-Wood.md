@@ -31,6 +31,7 @@ Off the main road to the east, past a spur that most travellers miss, is the Str
 |---|---|---|---|
 | The Wood Road | `wood-road` | — | The main north–south track through the wood. Wide enough for a cart by daylight; narrower than it should feel at night. Used, which means maintained, which means someone decided the through-route was worth the cost. |
 | The Old Clearing | `old-clearing` | — | A wide break in the canopy that has been a clearing for longer than the road has been a road. Firepit remnants and scattered bedrolls mark it as a waypoint. Nothing grows back in the open ground here, which has been true for as long as anyone has checked. |
+| The Foresters' Camp | `foresters-camp` | — | A semi-permanent working camp on the accessible west edge of the wood, where the woodcutters and foragers who work the near timber are based. Shift-occupied rather than settled; whoever is here at any given time knows what moved on the road recently. |
 | The Strangled Oak | `strangled-oak` | ✅ | A colossal dead tree at the end of an unmarked spur east of the road, wrapped so thickly in growth that the original wood is invisible. Not on any map. Found only by those who leave the road and look. The air around it carries a weight that has nothing to do with the wood's age. |
 
 ---

@@ -33,6 +33,7 @@ Three roads in. The same three roads out. The crossroads has looked exactly like
 | The Crestfall Square | `crestfall-square` | — | The central plaza at the convergence of Crestfall's three roads. Notice boards, townsfolk, civic life, and worn stone paving that has been smoothed by traffic for longer than the market has existed. |
 | The Aurelian Market | `aurelian-market` | — | A covered trading hall east of the square. General goods, tier-1 equipment, consumables, and the occasional thing that arrived without full provenance. |
 | The Hearthbound Inn | `hearthbound-inn` | — | The inn west of the square. Warmth, rest, and the cheapest ale in the region. The only proper rest point in Varenmark; recovery here follows standard rest costs. |
+| The Crestfall Garrison | `crestfall-garrison` | — | The town watch post on the north road, between the square and the Droveway exit. A small, permanently staffed building where Crestfall's guards report in and where work contracts are posted for those willing to deal with what comes in off the roads. |
 | The Low Quarter | `low-quarter` | — | The southern district, below the ridge. Less polished, more interesting. The commerce that doesn't register on the square's notice boards finds its way here. |
 
 ---

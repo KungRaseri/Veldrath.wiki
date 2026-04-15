@@ -30,6 +30,7 @@ At the far end of the cellar passage, behind a partial collapse large enough tha
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
 | The Halrow Threshold | `halrow-threshold` | — | The original gatehouse and entrance arch, still standing where the approach road terminates. The stone is older than it looks — the weathering pattern is inconsistent with the surrounding ruins in ways that suggest the arch predates the estate built around it. |
+| The Halrow Grounds | `halrow-grounds` | — | The exterior estate between the Threshold and the collapsed wings: cracked flagstone, overgrown and broken garden beds, a dry ornamental pool that has not held water in longer than anyone can estimate. The Halrow's outdoor occupants are encountered here before the descent into the cellar level. |
 | The Rootbound Cellars | `rootbound-cellars` | — | Underground storage chambers beneath the old west wing, extensively infiltrated by root systems from above. The passage goes further than storage cellars should. The root infiltration is heaviest near the sealed end — not lighter, as it would be if the roots were simply following moisture. |
 | The Collapsed Vault | `collapsed-vault` | ✅ | A vault at the end of the cellar passage that partially gave way — or was partially collapsed from the inside. Accessible only from the cellars. What is inside is not entirely inert. The Halrow is the most legible site in Varenmark; material records of the region's history survive here. |
 

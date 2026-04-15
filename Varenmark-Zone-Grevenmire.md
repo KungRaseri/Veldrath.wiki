@@ -29,6 +29,7 @@ Northeast of the crossing, an estate rises above the waterline — partially col
 
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
+| The Mire Marker | `mire-marker` | — | A carved stone at the western entry to the bog, where the road from Crestfall meets the beginning of soft ground. Old enough that the carving has been mostly weathered away. What remains suggests it was erected to orient travellers, but the orientation system it uses does not correspond to any current waymarking convention in Varenmark. |
 | The Mire Crossing | `mire-crossing` | — | The raised causeway road that cuts east–west through the bog's centre. The only way through Grevenmire that doesn't require finding your own path through open wetland. The gravel surface holds, mostly, and the edges are not places worth testing. |
 | The Sunken Estate | `sunken-estate` | — | A partially collapsed manor northeast of the crossing, one wing still standing above the waterline. No family name in any Crestfall record is associated with the structure. No account of who built it, occupied it, or when it was left. Whatever is in the remaining wing now does not greet visitors warmly. |
 | The Bone Hollow | `bone-hollow` | ✅ | A depression in the southern mire, below the waterline from any approach. Not visible from the crossing or the estate track. Found only by travellers who go south into open bog and look at the right moment. What accumulated there is bone, and it has been accumulating for a long time. |

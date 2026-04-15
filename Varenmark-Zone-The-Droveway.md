@@ -30,6 +30,7 @@ The Weathered Waypost at the northern end names towns that travellers who have b
 | Name | Slug | Hidden | Description |
 |---|---|---|---|
 | The Drove Road | `drove-road` | — | The main road itself, running the full length of the zone. Wide, worn, exposed. Built for cattle and the commerce that follows them, wide enough that nothing on either side can approach without being seen first. |
+| The Old Waystation | `old-waystation` | — | A roofless stone shelter at the road's midpoint, built when drove traffic was heavy enough to require a rest stop. The roof is long gone; the walls hold. Currently occupied by whoever the road brings — not always people with straightforward explanations for why they are here. |
 | The Weathered Waypost | `weathered-waypost` | — | An old carved stone marker at the northern end of the road. Names seven settlements on its faces. Several of those names correspond to nowhere currently inhabited. The carving style does not match anything in current use in Varenmark. Serves as a fast-travel anchor once discovered. |
 | The Sunken Fields | `sunken-fields` | ✅ | Fields west of the road that have been dropping below grade consistently, over decades, at a rate that has if anything been increasing. The ground here is soft in places where it has no geological reason to be. The cause is not recorded anywhere. |
 
