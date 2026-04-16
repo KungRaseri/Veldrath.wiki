@@ -135,7 +135,7 @@ These are the Calethic names of locations in Varenmark and how they became their
 
 | Current Common Name | Calethic Name | Meaning | Corruption Path |
 |---------------------|--------------|---------|-----------------|
-| **Varenmark** | *Vaelreld* | "Former-frontier-territory" (*vael–* + *vren* + *–eld*) | *Vaelreld* → *Vaelren* → *Varen* + Common *–mark* (borderland) appended by locals. Possibly also derived from *Vraen* + *–mark* ("the borderland of the Vraen"). Both origins are in scholarly debate. |
+| **Varenmark** | *Vaelren* | "Former-frontier" (*vael–* + *vren*, junction V-drop) | *Vaelren* → *Varen* + Common *–mark* (borderland) appended by locals. Possibly also derived from *Vraen* + *–mark* ("the borderland of the Vraen"). Both origins are in scholarly debate. |
 | **Ashlen Wood** | *Aetheld* | "Covenant-ground" (*aeth* + *–eld*) | TH-shift: *Aetheld* → *Asheld* → *Ashel* → *Ashlen*. Common *Wood* appended. |
 | **Grevenmire** | *Greveld* | "Testing-ground" (*grev* + *–eld*) | *Greveld* → *Grevel* → *Greven* + Common *mire* appended when locals only saw the bog. |
 | **The Droveway** | *Korrveld* | "The enduring passage" (*korr* + *vel*) | Fully replaced by Common *Droveway* (drove = cattle march, way = road). Calethic name survives on the Weathered Waypost. |
