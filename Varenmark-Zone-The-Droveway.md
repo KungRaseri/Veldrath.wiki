@@ -66,6 +66,6 @@ Beneath the road and the fields flanking it runs the underground connection netw
 
 The tunnels are collapsing. They have been collapsing since the Collapse ended the maintenance that kept them stable, and the rate has been slow enough that the surface expression — the Sunken Fields — has been gradual rather than catastrophic. The fields west of the road are sinking because the ground beneath them is hollow, and the hollow is caving in. The road itself has held better because the Caleth built the road surface over reinforced substrate. It will not hold indefinitely.
 
-The Waypost's carved names include Calethic administrative site designations corresponding to locations in the Varenmark project network, not human settlements. Players who have gathered enough context from the Halrow's records can cross-reference these names and identify what the network connected.
+The Waypost's carved names include Calethic administrative site designations corresponding to locations in the Varenmark project network, not human settlements. The road itself is listed as *Korrveld* — *the enduring passage*. The site designations carved alongside it reference *Aetheld*, *Greveld*, *Kaeldor*, and *Dornkeld* — names that, to anyone without the language, appear to be the names of distant settlements. Players who have gathered enough context from the Halrow's records can cross-reference these names and identify what the network connected.
 
 </details>

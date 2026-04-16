@@ -59,7 +59,7 @@ At the far end of the cellar passage, behind a partial collapse large enough tha
 
 ### The Management Facility
 
-The Halrow is the most legible Calethic site in Varenmark. It was also designed to be legible — at least to Calethic personnel.
+The Halrow is the most legible Calethic site in Varenmark. It was also designed to be legible — at least to Calethic personnel. The Calethic name was *Kaeldor* — *the place of the performed compact* — from *kaeld* (the compact-in-action, the executed binding) and *–or* (a place or state). Calethic site names were functional designations, not commemorative ones. *Kaeldor* means the Halrow was the site where the compact's work was actively administered. The corruption path to *Halrow* runs through H-mutation (*Kaeldor* → *Haldor*) and liquid consonant shift (*Haldr* → *Halrow*). The name survived without any understanding of what it meant.
 
 The estate above ground was always cover. The Caleth built the surface structure to give the location a function that would not attract scrutiny: a large holding, visibly occupied, plausibly explained by regional administrative needs. The real facility was underground. The cellar passage network extends significantly further than the estate footprint and connects, at depth, to the transit tunnel system running beneath the Droveway — providing direct underground access between the Halrow operation and the Pits excavation.
 

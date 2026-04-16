@@ -58,6 +58,8 @@ Co-levelled with the Halrow (4–6) to give players a choice at the arc's end: r
 
 ### The Deep Access Point
 
+The Calethic name was *Dornkeld* — *the deep hollow* — from *dorn* (deep, descend) and *keld* (hollow, pit, cavity below ground). The Common name describes the experience of the place. The Calethic name describes its structure. Neither name says anything about why it was built.
+
 The Drowning Pits were not an accident of mining or burial practice. The Caleth excavated these shafts with a specific target: a location in the deep substrate of Varenmark where the being's influence had already expressed itself into the physical geology — not a surface residue like the Ashlen Wood fragment, but something deeper, older, structural. A place where the boundary between ordinary material and the being's presence had already thinned without any Calethic intervention.
 
 The mire work in Grevenmire was preparatory — altering the substrate chemistry to make excavation through the lower ground layers viable. The Halrow was the management facility for the operation. The transit tunnels beneath the Droveway connected the logistical chain. Everything in Varenmark was oriented toward reaching this point.

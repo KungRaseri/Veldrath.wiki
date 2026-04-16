@@ -65,7 +65,7 @@ Crestfall did not grow organically from the convergence of three roads. The conv
 
 The town itself is entirely post-Calethic — the market, the inn, the Low Quarter all grew up in the way that settlements grow when a well-connected crossroads exists. None of the current inhabitants have any knowledge of what the crossroads was before it was a crossroads.
 
-Beneath the Crestfall Square, at depth, is a Calethic marker stone — an administrative inscription marking the location's designation and its position in the Varenmark network. It is inert. It has not served any active function since the Collapse. It is the least dramatic remnant in Varenmark: the thing that connects everything was always a piece of administrative infrastructure, built to last without requiring maintenance.
+Beneath the Crestfall Square, at depth, is a Calethic marker stone — an administrative inscription marking the location's designation and its position in the Varenmark network. The inscription gives the site's Calethic name: *Korreldh* — *the passage-place*, from *korr* (passage, way, transit) and *–eldh* (a compound ground-suffix). What is now a market town with three converging roads was once designated as a waypoint in a transit network. The name survived, buried. The function did not. It is inert. It has not served any active function since the Collapse. It is the least dramatic remnant in Varenmark: the thing that connects everything was always a piece of administrative infrastructure, built to last without requiring maintenance.
 
 Players who fully reconstruct the Varenmark arc understand that they began at a node in a system — not randomly, not at a natural starting point, but at a specifically designated access location.
 

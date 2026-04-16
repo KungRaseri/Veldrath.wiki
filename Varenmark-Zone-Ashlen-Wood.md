@@ -57,6 +57,8 @@ Off the main road to the east, past a spur that most travellers miss, is the Str
 
 ### The Binding Site
 
+The Calethic name for this site was *Aetheld* — *covenant-ground*. The name is not ambiguous: *aeth* is the compact itself, and *–eld* is the ground where a thing is located. The Caleth designated this place as the ground of the compact before any work had been done here, which tells you the order of operations: they found the influence already expressed in the land, recognised it as the compact's presence, and named the site for what it was before they began working on it.
+
 The Ashlen Wood was the Caleth's earliest work in Varenmark — their first attempt to interact directly with the being's influence once they had identified that it had already expressed itself into the physical land here. The approach was binding: anchor a fragment of the influence to a fixed, stable physical location. Contain it. Study it from fixed proximity.
 
 The Strangled Oak is the binding point. The Caleth selected the oldest living thing in the wood, constructed an anchoring array around it, and used it as the physical medium for a fragment of the being's presence they had isolated from the surrounding substrate. The tree died as a result — not immediately, but gradually over what would have been years of sustained anchoring pressure. The growth wrapped around it afterward is not natural decay; it is the residual effect of the anchoring working in ways the Caleth did not fully predict.

@@ -18,7 +18,7 @@ No two cultures agree entirely on what happened. The disagreements are not minor
 
 What the surviving accounts do agree on: the Calethic Empire ended. Its infrastructure failed. Its territories fragmented. The magic it depended on stopped working the way it had. Cities were abandoned, partially destroyed, or simply ceased to be maintained. The population that survived dispersed into the land the empire had held and began, over generations, to build other things.
 
-The Calethic name for the Collapse: [TBD — language pass Q3].
+The Calethic name for the Collapse is **Kaelorneth** — literally "the great unmaking of the order" (*kael*: the first compact / great; *orn*: dissolve, unmake; *–eth*: collective suffix). The Aethori use the shortened form *Orneth* — simply "the unmaking." Neither survived into casual Common use; the word for the event is now entirely the Common *Collapse*, a descriptive coinage that says nothing about what was lost.
 
 ---
 
@@ -44,13 +44,17 @@ The **Bound** — people carrying compulsion baked into bloodlines across genera
 
 The **scattered and purposeless** — carrying old instructions with no surviving context. They follow patterns they cannot explain, in service of goals that no longer exist in any form they could recognise.
 
-Their full Calethic title: [TBD — language pass Q3].
+Their full Calethic title is **Thornkaelaethori** — "the great-compact-witnessing keepers," from *thorn* (witness, formally observe), *kael* (great, the first compact), and *Aethori* (keepers of the compact): those who witnessed and keep the first compact. In formal ceremony the title is spoken category-first: *"Aethori, Thornkael."* In all practical use — and in Common — the order is simply the Aethori. The full title survives in internal records and ceremony. Common never acquired it.
 
 ---
 
 ## The Unbound Ruin
 
-Scholars who study the Collapse call it the **Unbound**. People who encounter its effects and do not use scholarly language call it the **Ruin**. The Caleth and the Aethori had other names for it that are not in general use and are not fully translatable. The Calethic name: [TBD — language pass Q3].
+Scholars who study the Collapse call it the **Unbound**. People who encounter its effects and do not use scholarly language call it the **Ruin**. The Caleth and the Aethori had other names for it that are not in general use and are not fully translatable.
+
+The working Calethic name — used in administrative records and among non-priestly Caleth — was **Orveld**: from *or–* (without, negation) and *veld* (the unconstrained, existence-without-limit): "that which exists without constraint." It is from *Orveld* that the scholarly term *Unbound* derives, which means some scholar at some point read the Calethic records accurately and translated rather than corrupted them.
+
+The Aethori's ceremonial name was **Thaelornvael**: *thael* (illuminate, revelation, force-knowing) + *orn* (unmake) + *vael* (enduring presence): "the enduring illuminating presence that unmakes." They named it for what they believed it gave them — illumination, knowledge — before they understood that a name can be an indictment. The Aethori inner circle still use this name in ritual contexts.
 
 The Unbound exists outside all constraint — that is not a metaphor about its power but a description of its nature. Its presence is what it means for anything it touches to be in contact with something that operates without the limits that condition ordinary existence. The compact did not create it. The Collapse did not destroy it. What the Collapse did was end the arrangement that had given the Caleth their stable access and force a retaliatory alteration to the world, after which the being retreated into reduced presence.
 
