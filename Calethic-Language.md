@@ -182,4 +182,4 @@ Whether the Aethori are aware of this remains unclear.
 
 ---
 
-*For the complete linguistic design reference, including full root dictionary, morphology rules, and named-entity derivation tables, see the authorial document `.github/copilot-memory/calethic-language.md`.*
+*For the complete linguistic design reference, including full root dictionary, morphology rules, and named-entity derivation tables, see the authorial document `docs/lore/calethic-language.md`.*
