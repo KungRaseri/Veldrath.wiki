@@ -18,8 +18,8 @@ Three roads in. The same three roads out. The crossroads has looked exactly like
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Town |
 | **Level Range** | 0 – 2 |
-| **Map File** | `crestfall.tmx` |
-| **Map Size** | 64 × 48 tiles |
+| **Map Graph** | `zone:crestfall` |
+| **Entry Node** | `zone:crestfall:entry` |
 | **Has Inn** | ✅ *(The Hearthbound Inn)* |
 | **Has Merchant** | ✅ *(The Aurelian Market)* |
 | **Starter Zone** | ✅ |

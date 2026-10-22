@@ -18,21 +18,22 @@ For new arrivals, it looks like an unremarkable starting point.
 | **Biome** | Countryside / Lowland |
 | **Level Range** | 0 – 6 |
 | **Starter Region** | ✅ |
-| **Region Map** | `varenmark.tmx` (30 × 22 tiles) |
+| **Map Graph** | `region:varenmark` |
+| **Entry Node** | `region:varenmark:entry` |
 | **Connects To** | [[Greymoor\|Region-Greymoor]] *(east border)* |
 
 ---
 
 ## Zones
 
-| Zone | Name | Type | Level Range | Map Size | Arc Position | Page |
+| Zone | Name | Type | Level Range | Map Graph | Arc Position | Page |
 |---|---|---|---|---|---|---|
-| `crestfall` | Crestfall | Town | 0 – 2 | 64 × 48 | Entry — the crossroads town | [[Varenmark-Zone-Crestfall]] |
-| `ashlen-wood` | The Ashlen Wood | Wilderness | 1 – 2 | 80 × 60 | First wilderness — old forest, wrong light | [[Varenmark-Zone-Ashlen-Wood]] |
-| `the-droveway` | The Droveway | Wilderness | 1 – 2 | 96 × 40 | First wilderness — open road, long sightlines | [[Varenmark-Zone-The-Droveway]] |
-| `grevenmire` | Grevenmire | Wilderness | 3 – 3 | 80 × 56 | Escalation — the mire, half-sunken ruins | [[Varenmark-Zone-Grevenmire]] |
-| `the-halrow` | The Halrow | Wilderness | 4 – 6 | 64 × 48 | Arc's end — ruined estate, cellars that go further than they should | [[Varenmark-Zone-The-Halrow]] |
-| `drowning-pits` | The Drowning Pits | Dungeon | 4 – 6 | 48 × 40 | Arc's end — excavation shafts, deep water, no recorded purpose | [[Varenmark-Zone-Drowning-Pits]] |
+| `crestfall` | Crestfall | Town | 0 – 2 | `zone:crestfall` | Entry — the crossroads town | [[Varenmark-Zone-Crestfall]] |
+| `ashlen-wood` | The Ashlen Wood | Wilderness | 1 – 2 | `zone:ashlen-wood` | First wilderness — old forest, wrong light | [[Varenmark-Zone-Ashlen-Wood]] |
+| `the-droveway` | The Droveway | Wilderness | 1 – 2 | `zone:the-droveway` | First wilderness — open road, long sightlines | [[Varenmark-Zone-The-Droveway]] |
+| `grevenmire` | Grevenmire | Wilderness | 3 – 3 | `zone:grevenmire` | Escalation — the mire, half-sunken ruins | [[Varenmark-Zone-Grevenmire]] |
+| `the-halrow` | The Halrow | Wilderness | 4 – 6 | `zone:the-halrow` | Arc's end — ruined estate, cellars that go further than they should | [[Varenmark-Zone-The-Halrow]] |
+| `drowning-pits` | The Drowning Pits | Dungeon | 4 – 6 | `zone:drowning-pits` | Arc's end — excavation shafts, deep water, no recorded purpose | [[Varenmark-Zone-Drowning-Pits]] |
 
 ---
 

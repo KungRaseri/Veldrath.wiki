@@ -18,8 +18,8 @@ Off the main road to the east, past a spur that most travellers miss, is the Str
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Wilderness |
 | **Level Range** | 1 – 2 |
-| **Map File** | `ashlen-wood.tmx` |
-| **Map Size** | 80 × 60 tiles |
+| **Map Graph** | `zone:ashlen-wood` |
+| **Entry Node** | `zone:ashlen-wood:entry` |
 | **Has Inn** | — |
 | **Has Merchant** | — |
 

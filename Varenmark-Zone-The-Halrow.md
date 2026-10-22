@@ -18,8 +18,8 @@ At the far end of the cellar passage, behind a partial collapse large enough tha
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Wilderness |
 | **Level Range** | 4 – 6 |
-| **Map File** | `the-halrow.tmx` |
-| **Map Size** | 64 × 48 tiles |
+| **Map Graph** | `zone:the-halrow` |
+| **Entry Node** | `zone:the-halrow:entry` |
 | **Has Inn** | — |
 | **Has Merchant** | — |
 

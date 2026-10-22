@@ -1,11 +1,11 @@
 # Implementation Status
 
-**Last Updated**: June 27, 2026  
-**Build Status**: ✅ Clean build (all projects compile, last verified Session-31)  
-**Test Status**: ~4,500+ tests across 376 test files (approximate, pending fresh `dotnet test` run)  
+**Last Updated**: October 22, 2026
+**Build Status**: ✅ Clean build (`Realm.Full.slnx`, 0 warnings / 0 errors, Session-47)
+**Test Status**: ✅ 4,753 passing across 13 test projects (Session-47)
 **Overall Completion**: 20/20 backend systems (100%) — Modding deferred to post-launch
 
-> **Note**: This tracker was stale from March 19 to June 27, 2026. Updated in Session-39 to reflect post-Session-31 work including auth overhaul, chat/moderation, editorial system, Veldrath.Web, monitoring infrastructure, and agent configuration.
+> **Note**: Updated in Session-47 (October 2026). The tile/TMX map layer has been fully removed and replaced by the unified database map graph (`Map`, `MapNode`, `MapEdge`) with cardinal node navigation, a text-first game UI, and JSON map authoring through RealmForge. Content counts: 23 maps / 130 nodes / 196 edges.
 
 ---
 
@@ -34,7 +34,7 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 | 17 | **Multiplayer Server** | ✅ Complete | ASP.NET Core + SignalR, hub→MediatR bridge (21 wired commands), zone/region management, combat sessions |
 | 18 | **Chat & Moderation** | ✅ Complete | Zone/Global/Whisper/System channels, role-based command suggestions, /ignore, /warn, /mute, /ban |
 | 19 | **Monitoring & Admin** | ✅ Complete | Prometheus + Grafana dashboards, health checks, developer endpoints, admin tools, player reports |
-| 20 | **World & Lore** | ✅ Complete | Full world backstory, Varenmark region (6 zones), Calethic language (designed conlang), tilemap system |
+| 20 | **World & Lore** | ✅ Complete | Full world backstory, Varenmark region (6 zones), Calethic language (designed conlang), unified map graph (`Map`/`MapNode`/`MapEdge`) with JSON authoring |
 
 ---
 

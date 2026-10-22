@@ -18,8 +18,8 @@ Co-levelled with the Halrow (4–6) to give players a choice at the arc's end: r
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Dungeon |
 | **Level Range** | 4 – 6 |
-| **Map File** | `drowning-pits.tmx` |
-| **Map Size** | 48 × 40 tiles |
+| **Map Graph** | `zone:drowning-pits` |
+| **Entry Node** | `zone:drowning-pits:entry` |
 | **Has Inn** | — |
 | **Has Merchant** | — |
 

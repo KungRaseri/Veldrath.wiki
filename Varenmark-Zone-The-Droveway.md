@@ -18,8 +18,8 @@ The Weathered Waypost at the northern end names towns that travellers who have b
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Wilderness |
 | **Level Range** | 1 – 2 |
-| **Map File** | `the-droveway.tmx` |
-| **Map Size** | 96 × 40 tiles |
+| **Map Graph** | `zone:the-droveway` |
+| **Entry Node** | `zone:the-droveway:entry` |
 | **Has Inn** | — |
 | **Has Merchant** | — |
 

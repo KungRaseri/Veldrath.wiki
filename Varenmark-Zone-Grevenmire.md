@@ -18,8 +18,8 @@ Northeast of the crossing, an estate rises above the waterline — partially col
 | **Region** | [[Varenmark\|Region-Varenmark]] |
 | **Type** | Wilderness |
 | **Level Range** | 3 – 3 |
-| **Map File** | `grevenmire.tmx` |
-| **Map Size** | 80 × 56 tiles |
+| **Map Graph** | `zone:grevenmire` |
+| **Entry Node** | `zone:grevenmire:entry` |
 | **Has Inn** | — |
 | **Has Merchant** | — |
 
