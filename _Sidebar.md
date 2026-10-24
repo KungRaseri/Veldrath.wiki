@@ -61,5 +61,5 @@
 ## 🔧 RealmForge
 - [[Overview|Forge-Overview]]
 
-## 🌱 RealmFoundry
-- [[Overview|Foundry-Overview]]
+## 🌱 Veldrath web app (Foundry, editorial, admin)
+- [[Foundry|Foundry-Overview]]

@@ -29,7 +29,7 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 | 12 | **Reputation System** | ✅ Complete | Faction standings, consequences |
 | 13 | **Save/Load System** | ✅ Complete | Game state persistence |
 | 14 | **Catalog Systems** | ✅ Complete | Items, enemies, NPCs, materials, enchantments, loot tables, recipes, quests, skills, zones, locations, actors, dialogue, languages, traits, material properties, organizations, powers |
-| 15 | **Content Management** | ✅ Complete | RealmForge editor, RealmFoundry community portal, 20 content types |
+| 15 | **Content Management** | ✅ Complete | RealmForge editor, Foundry submissions in the SvelteKit web app, 20 content types |
 | 16 | **Authentication & Accounts** | ✅ Complete | Registration, login, OAuth (Discord/Google/Microsoft), JWT, forgot password, email confirmation, account profile, session management, provider linking |
 | 17 | **Multiplayer Server** | ✅ Complete | ASP.NET Core + SignalR, hub→MediatR bridge (21 wired commands), zone/region management, combat sessions |
 | 18 | **Chat & Moderation** | ✅ Complete | Zone/Global/Whisper/System channels, role-based command suggestions, /ignore, /warn, /mute, /ban |
@@ -113,9 +113,8 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 | `Veldrath.Server.Tests` | 63 | ~728 | ✅ (8 pre-existing failures uncharacterized) |
 | `Veldrath.Client.Tests` | 40 | ~713 | ✅ |
 | `RealmForge.Tests` | 6 | ~8 | ✅ |
-| `RealmFoundry.Tests` | 8 | ~51 | ✅ |
-| `Veldrath.Auth.Tests` | 6 | ~new~ | ✅ |
-| `Veldrath.Web.Tests` | 6 | ~31 | ✅ |
+| `Veldrath.Auth.Tests` | 6 | ~ | ✅ |
+| `Veldrath.GameClient.Core.Tests` | 5 | ~ | ✅ |
 | `Veldrath.Discord.Tests` | 4 | ~ | ✅ |
 | `Veldrath.Assets.Tests` | 5 | ~10 | ✅ |
 | **Total** | **376** | **~4,500+** | **Pending fresh run** |
@@ -128,9 +127,10 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 
 - **Engine**: RealmEngine.Core (MediatR CQRS + vertical slices), RealmEngine.Shared (models/interfaces), RealmEngine.Data (EF Core persistence)
 - **Server**: Veldrath.Server (ASP.NET Core 10 + SignalR, 4 DbContexts, 15+ endpoint groups, 21 Hub→MediatR bridges)
-- **Client**: Veldrath.Client (Avalonia 11.2 + ReactiveUI, MVVM)
-- **Auth**: Veldrath.Auth (shared library), Veldrath.Auth.Blazor (Blazor auth state), OAuth (Discord/Google/Microsoft)
-- **Tools**: RealmForge (Avalonia content editor), RealmFoundry (Blazor community portal)
-- **Infrastructure**: Docker Compose (Postgres, Prometheus, Grafana), Caddy reverse proxy, GitHub Actions CI/CD
+- **Client**: Veldrath.Client (Avalonia 11 + ReactiveUI, MVVM) hosting the Svelte desktop build; Veldrath.GameClient.Core for shared connection state
+- **Web**: `web/` SvelteKit 3 + Svelte 5 app — public site, auth, game client, Foundry, editorial, admin, moderation
+- **Auth**: Better Auth (web) plus ASP.NET Core Identity (desktop sign-in and RBAC) with OAuth (Discord/Google/Microsoft)
+- **Tools**: RealmForge (Avalonia content editor)
+- **Infrastructure**: Docker Compose (Postgres, Prometheus, Grafana), Coolify + Traefik, GitHub Actions CI/CD
 - **Monitoring**: Prometheus metrics + Grafana dashboards (4 provisioned)
 - **Agent**: Roo Code with 8 skills, 8 memory files in `.github/agent-memory/`
