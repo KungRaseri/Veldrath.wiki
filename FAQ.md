@@ -14,9 +14,9 @@ Not yet — it's a fully functional game *engine backend*. Almost all game syste
 
 RealmEngine is **UI-agnostic** — it has zero UI framework dependencies and exposes everything via MediatR commands and queries. Any .NET application can call `mediator.Send(command)` to consume it.
 
-The official clients built in *this repository* both use [Avalonia](https://avaloniaui.net/):
-- **Veldrath.Client** — cross-platform desktop client for the multiplayer game
-- **RealmForge** — Postgres content editor
+The official game client built in *this repository* is the **SvelteKit app in `web/`** — Veldrath is
+web-first, and the Avalonia desktop client was retired for that reason. [Avalonia](https://avaloniaui.net/)
+is still used for one surface: **RealmForge**, the Postgres content editor.
 
 External consumers like Godot (via GDNative), Unity (via C# scripting), or a custom console app are fully supported by the architecture — they just aren't actively developed here.
 
@@ -39,9 +39,9 @@ Three reasons:
 2. **Pipeline behaviors** — Validation, logging, and error handling attach to every operation automatically without touching handler code.
 3. **Consumer-agnostic** — any .NET UI layer calls `mediator.Send(command)` and gets back a typed DTO. No need to expose internal services.
 
-### Why Avalonia instead of WPF for the client and RealmForge?
+### Why Avalonia instead of WPF for RealmForge?
 
-Cross-platform. Avalonia runs on Windows, macOS, and Linux. WPF is Windows-only. Since the server runs on Linux (Docker), having a matching Linux-compatible client matters.
+Cross-platform. Avalonia runs on Windows, macOS, and Linux; WPF is Windows-only. Since the server and database run on Linux (Docker), the editor has to run anywhere the team works.
 
 ### Why PostgreSQL and EF Core for persistence?
 
@@ -56,13 +56,15 @@ This approach gives the engine typed entities, queryable indexes, and schema mig
 ### Why are tests split across six projects instead of one?
 
 Each test project mirrors its source project. This means:
-- CI can run engine tests without pulling in client/server dependencies
-- Test isolation — a failing client test doesn't block an engine release
-- Coverage is reported per component (engine, client, server, forge)
+- CI can run engine tests without pulling in server/tooling dependencies
+- Test isolation — a failing tooling test doesn't block an engine release
+- Coverage is reported per component (engine, server, forge, discord, web)
 
-### Why is `InternalsVisibleTo` used in the client project?
+### Why is `InternalsVisibleTo` used?
 
-A few ViewModel methods (like `DoRegisterAsync`) are internal to prevent external callers from bypassing the `CanExecute` guard on `ReactiveCommand`. Tests need to call them directly to cover defensive guard branches. `InternalsVisibleTo` gives the test project access without making the API public.
+Some services expose `internal` helpers so external callers cannot bypass a guard (for example a
+ViewModel's `CanExecute` path). Tests need to call them directly to cover the defensive branches, and
+`InternalsVisibleTo` grants that without widening the public API.
 
 ### What's the `wiki/` folder in the repo root?
 
@@ -76,11 +78,11 @@ It's a [git submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules) poin
 
 Yes. Because RealmEngine exposes everything through MediatR commands and queries, any .NET-capable consumer can integrate it. For Godot, you'd add the engine DLLs as a plugin and call `mediator.Send()` from C# scripts via GDNative. The same pattern works for Unity, a console app, or any other .NET host.
 
-A dedicated Godot or Unity project is not included in this repository — the focus here is the engine itself and the official Avalonia-based clients (Veldrath, RealmForge).
+A dedicated Godot or Unity project is not included in this repository — the focus here is the engine itself, the SvelteKit web client, and RealmForge.
 
 ### Is Veldrath (multiplayer) production-ready?
 
-Not yet — it's in active development. The server and client build and run, character creation works end-to-end, and the SignalR hub connects. Full gameplay loop support is in progress.
+Not yet — it's in active development. The server and web client build and run, character creation works end-to-end, and the SignalR hub connects. Full gameplay loop support is in progress.
 
 ---
 

@@ -34,8 +34,8 @@ Pick the solution that matches what you're working on:
 # Engine libraries only (fastest) — no Avalonia required
 dotnet build RealmEngine.slnx
 
-# Client + Server (Avalonia required)
-dotnet build Veldrath.slnx
+# Game server
+dotnet build Veldrath.Server.slnx
 
 # Tooling (RealmForge editor)
 dotnet build RealmForge.slnx
@@ -52,8 +52,8 @@ dotnet build Realm.Full.slnx
 # Engine libraries — fast, no UI
 dotnet test RealmEngine.slnx
 
-# Client tests (headless Avalonia, excludes interactive UI tests)
-dotnet test Veldrath.Client.Tests --filter "Category!=UI"
+# Tooling tests (headless Avalonia, excludes interactive UI tests)
+dotnet test RealmForge.Tests --filter "Category!=UI"
 
 # Full suite, excluding interactive UI tests
 dotnet test Realm.Full.slnx --filter "Category!=UI"
@@ -103,8 +103,8 @@ docker compose up postgres -d
 # Then build and run the server
 dotnet run --project Veldrath.Server
 
-# In a second terminal, run the client
-dotnet run --project Veldrath.Client
+# In a second terminal, start the game client (the SvelteKit app)
+cd web && npm run dev
 ```
 
 ---
@@ -116,8 +116,8 @@ RealmEngine/
 ├── RealmEngine.Core/       # Game logic — Features/, Generators/, Services/
 ├── RealmEngine.Data/       # EF Core repositories — ContentDbContext + GameDbContext
 ├── RealmEngine.Shared/     # Shared models and abstractions
-├── Veldrath.Server/    # ASP.NET Core game server
-├── Veldrath.Client/    # Avalonia UI desktop client
+├── Veldrath.Server/        # ASP.NET Core game server
+├── web/                    # SvelteKit app — the only game client
 ├── RealmForge/             # Avalonia DB content editor for game entities
 ├── [Project].Tests/        # One test project per library/app
 ├── docs/                   # Full documentation (also on GitHub Pages)

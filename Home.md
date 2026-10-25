@@ -2,7 +2,7 @@
 
 RealmEngine is a **.NET 10 RPG backend engine** built around clean architecture principles — CQRS with MediatR, vertical slice feature organization, and a PostgreSQL-backed content catalog.
 
-It's designed to be **UI-agnostic** — any .NET application consumes it via a simple `mediator.Send(command)` API. **Veldrath** (the official game) ships as a SvelteKit web app plus an [Avalonia](https://avaloniaui.net/) desktop client, and **RealmForge** is the Avalonia editor for the Postgres content database.
+It's designed to be **UI-agnostic** — any .NET application consumes it via a simple `mediator.Send(command)` API. **Veldrath** (the official game) ships as a SvelteKit web app — its only client, web-first by design — and **RealmForge** is the [Avalonia](https://avaloniaui.net/) editor for the Postgres content database.
 
 ---
 
@@ -14,9 +14,7 @@ It's designed to be **UI-agnostic** — any .NET application consumes it via a s
 | **RealmEngine.Data** | EF Core persistence, content & save-game repositories |
 | **RealmEngine.Shared** | Shared models, abstractions, and utilities |
 | **Veldrath.Server** | ASP.NET Core game server with SignalR real-time hub |
-| **Veldrath.Client** | Avalonia cross-platform desktop client |
-| **Veldrath.GameClient.Core** | Shared client-side connection state, payloads, and hub services |
-| **web/** | SvelteKit 3 app: public site, auth, game client, Foundry, editorial, admin, moderation |
+| **web/** | SvelteKit 3 app — the only game client: public site, auth, game, Foundry, editorial, admin, moderation |
 | **RealmForge** | Avalonia DB content editor for managing game entities |
 
 ---

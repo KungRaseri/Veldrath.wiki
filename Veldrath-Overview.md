@@ -7,7 +7,7 @@ Veldrath is the official multiplayer RPG built on the RealmEngine library.
 | Component | Description |
 |-----------|-------------|
 | [[Server\|Veldrath-Server]] | ASP.NET Core + SignalR game server |
-| [[Client\|Veldrath-Client]] | Avalonia cross-platform desktop client |
+| **web/** | SvelteKit app — the only game client (web-first) |
 | **Veldrath.Contracts** | Shared DTOs between client and server |
 | **Veldrath.Discord** | Discord bot integration |
 

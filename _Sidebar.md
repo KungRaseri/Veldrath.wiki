@@ -46,7 +46,6 @@
 - [[Overview|Veldrath-Overview]]
 - [[World Lore|World-Veldrath]]
 - [[Server|Veldrath-Server]]
-- [[Client|Veldrath-Client]]
 - [[World & Zones|Veldrath-World]]
 
 **Regions & Zones**

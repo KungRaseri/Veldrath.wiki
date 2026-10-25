@@ -111,10 +111,7 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 | `RealmEngine.Shared.Tests` | 34 | ~803 | ✅ |
 | `RealmEngine.Data.Tests` | 21 | ~237 | ✅ |
 | `Veldrath.Server.Tests` | 63 | ~728 | ✅ (8 pre-existing failures uncharacterized) |
-| `Veldrath.Client.Tests` | 40 | ~713 | ✅ |
-| `RealmForge.Tests` | 6 | ~8 | ✅ |
-| `Veldrath.Auth.Tests` | 6 | ~ | ✅ |
-| `Veldrath.GameClient.Core.Tests` | 5 | ~ | ✅ |
+| `RealmForge.Tests` | 6 | ~27 | ✅ |
 | `Veldrath.Discord.Tests` | 4 | ~ | ✅ |
 | `Veldrath.Assets.Tests` | 5 | ~10 | ✅ |
 | **Total** | **376** | **~4,500+** | **Pending fresh run** |
@@ -127,9 +124,8 @@ All 20 backend systems are now implemented. The previously "Not Started" Modding
 
 - **Engine**: RealmEngine.Core (MediatR CQRS + vertical slices), RealmEngine.Shared (models/interfaces), RealmEngine.Data (EF Core persistence)
 - **Server**: Veldrath.Server (ASP.NET Core 10 + SignalR, 4 DbContexts, 15+ endpoint groups, 21 Hub→MediatR bridges)
-- **Client**: Veldrath.Client (Avalonia 11 + ReactiveUI, MVVM) hosting the Svelte desktop build; Veldrath.GameClient.Core for shared connection state
-- **Web**: `web/` SvelteKit 3 + Svelte 5 app — public site, auth, game client, Foundry, editorial, admin, moderation
-- **Auth**: Better Auth (web) plus ASP.NET Core Identity (desktop sign-in and RBAC) with OAuth (Discord/Google/Microsoft)
+- **Client**: `web/` SvelteKit 3 + Svelte 5 app — the only game client, plus the public site, auth, Foundry, editorial, admin, and moderation
+- **Auth**: Better Auth is the single source of truth for web credentials and sessions; the .NET server validates Better Auth-minted JWTs and owns RBAC claims
 - **Tools**: RealmForge (Avalonia content editor)
 - **Infrastructure**: Docker Compose (Postgres, Prometheus, Grafana), Coolify + Traefik, GitHub Actions CI/CD
 - **Monitoring**: Prometheus metrics + Grafana dashboards (4 provisioned)
