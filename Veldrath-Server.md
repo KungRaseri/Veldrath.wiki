@@ -17,10 +17,13 @@ All game operations flow through `GameHub` → MediatR → `RealmEngine.Core` ha
 
 ## API Endpoints
 
+Registration, sign-in, OAuth, password reset, and email confirmation are owned by **Better Auth** in
+the SvelteKit app. The server validates the game JWTs it mints and only exposes the endpoints below
+(`/api/internal/email/*` is the token-guarded relay Better Auth calls to send mail).
+
 | Endpoint | Description |
 |----------|-------------|
-| `POST /api/auth/register` | Register a new player account |
-| `POST /api/auth/login` | Log in, receive JWT + refresh token |
+| `GET /api/account/profile` | Current account profile with roles and permissions |
 | `GET /api/characters` | List characters for authenticated player |
 | `POST /api/characters` | Create a new character |
 | `DELETE /api/characters/{id}` | Delete a character |
